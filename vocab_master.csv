@@ -19,7 +19,7 @@ verb_prep,begegnen (+Dat),to run into / encounter,,,2026-10-23,2,"governs dative
 verb_prep,beginnen mit (+Dat),to begin with / to start with,"Toma, wann beginnst du auf der Arbeit mit dem Duzen?",,2026-11-20,3,,Verb + Präp.
 verb_prep,beharren auf (+Dat),to persist in / to (stubbernly) stick to a position,"Er beharrt auf seiner Meinung, obwohl alle Beweise dagegen sprechen. / Trotz heftiger Kritik beharrte sie auf ihrem Standpunkt.",,2026-11-19,3,,Verb + Präp.
 verb_prep,beneiden um (+Akk),to envy,"Viele beneiden ihn um seinen Erfolg, ohne zu wissen, wie hart er dafür gearbeitet hat.",,2026-11-24,2,,Verb + Präp.
-verb_prep,beruhen auf (+Dat),to be gounded in / to be based on / to rest on,"Sie besteht auf ihrem Recht, den Vertrag zu kündigen. / Der Kunde bestand auf einer vollständigen Rückerstattung.",,2026-10-26,2,,Verb + Präp.
+verb_prep,beruhen auf (+Dat),to be gounded in / to be based on / to rest on,"Sie besteht auf ihrem Recht, den Vertrag zu kündigen. / Der Kunde bestand auf einer vollständigen Rückerstattung.",,2026-11-29,3,,Verb + Präp.
 verb_prep,Bescheid geben (+Dat),to let someone know / to inform someone,Wir geben Ihnen im Laute des nächsten Monats über den weiteren Bewerbungsprozess Bescheid.,,2026-11-26,3,from uploaded list,Verb + Präp.
 verb_prep,Bescheid sagen (+Dat),let (someone) know,"Ich sage dir Bescheid, sobald ich etwas Neues weiß.",,2026-11-04,2,from uploaded list,Verb + Präp.
 verb_prep,Bescheid wissen über (+Akk),to be informed about / to know about,Die Eltern wussten lange nicht über die Pläne des Sohnes Bescheid.,,2026-10-17,3,from uploaded list,Verb + Präp.
@@ -58,7 +58,7 @@ verb_prep,Einfluss nehmen auf (+Akk),to exert influence on / to have an impact o
 verb_prep,einwilligen in (+Akk),to consent,"Der Patient willigte in die Operation ein, nachdem er ausführlich beraten worden war.",,2026-10-05,1,,Verb + Präp.
 verb_prep,entsprechen (+Dat),to correspond to,,,2026-10-15,2,"governs dative, no preposition — grouped as valence pattern",Verb + Präp.
 verb_prep,erinnern an (+Akk),to remind (someone) of,Die Blätter erinnern mich an meine Heimat in den USA.,The leaves remind me of my home in the USA.,2026-11-03,2,note reflexive (sich erinnern an) vs non-reflexive (jdn erinnern an) — different subject,Verb + Präp.
-verb_prep,erkennen an (+Dat),to recognise by / to identify by,"Ich erkenne am Geruch, ob das Gemüse frisch ist oder nicht. / Woran erkennen Sie gutes Brot?",,2026-10-14,2,,Verb + Präp.
+verb_prep,erkennen an (+Dat),to recognise by / to identify by,"Ich erkenne am Geruch, ob das Gemüse frisch ist oder nicht. / Woran erkennen Sie gutes Brot?",,2026-11-29,3,,Verb + Präp.
 verb_prep,erkranken an (+Dat),to fall ill with / to develop a disease,"Sie erkrankte im Alter von 40 Jahren an Brustkrebs. / Immer mehr Menschen erkranken an Diabetes, vor allem in westlichen Ländern.",,2026-11-24,2,,Verb + Präp.
 verb_prep,flüchten vor (+Dat),to flee from,Die Familie flüchtete vor dem Krieg in ein benachbartes Land.,,2026-11-11,2,,Verb + Präp.
 verb_prep,fragen nach (+Dat),to ask about,Schiphrah fragt nach dem Befinden des Pharao.,Shiphrah asks about Pharaoh's state of health.,2026-10-31,3,,Verb + Präp.
@@ -94,7 +94,7 @@ verb_prep,Respekt haben vor (+Dat),to have respect for,In der Altenpflege sollte
 verb_prep,riechen nach (+Dat),to smell like,Die frisch gebackenen Brötchen riechen nach Zimt und Vanille.,,2026-11-20,2,,Verb + Präp.
 verb_prep,Rücksicht nehmen auf (+Akk),to show consideration for / to be considerate of,"Liebe Nachbarn, nehmen Sie bitte Rücksicht und machen Sie die Musik nachts leiser",,2026-11-03,2,from uploaded list,Verb + Präp.
 verb_prep,schimpfen über (+Akk),to rant about / to scold about,Er schimpfte lautstark über die ständigen Verspätungen der Bahn.,,2026-11-27,5,,Verb + Präp.
-verb_prep,Schluss machen mit (+Dat),to end / finish with / to break up with,Wir machen Schluss mit hohen Preisen. 50 % Rabatt auf allesl,,2026-11-25,2,from uploaded list,Verb + Präp.
+verb_prep,Schluss machen mit (+Dat),to end / finish with / to break up with,Wir machen Schluss mit hohen Preisen. 50 % Rabatt auf allesl,,2026-11-29,3,from uploaded list,Verb + Präp.
 verb_prep,schmecken nach (+Dat),to taste like,Die Suppe schmeckt nach Knoblauch und frischen Kräutern.,,2026-11-20,4,,Verb + Präp.
 verb_prep,schreiben über (+Akk),to write about,Nhan schreibt seiner Großmutter einen Brief über sein neues Leben.,,2026-11-21,3,,Verb + Präp.
 verb_prep,schwärmen von (+Dat),to rave about / to be enthusiastic about,Sie schwärmt noch heute von ihrer Reise durch Südamerika.,,2026-11-18,3,,Verb + Präp.
@@ -170,11 +170,11 @@ verb_prep,Vertrauen genießen bei (+Dat),to enjoy the trust of / to be trusted b
 verb_prep,verzichten auf (+Akk),to do without / to give up / to forgo,"Der Arzt rät ihr, auf Zucker zu verzichten.",,2026-11-09,3,,Verb + Präp.
 verb_prep,Vorbereitungen treffen für (+Akk),to make preparations for,Hedda Aziz und ihr Kollege treffen Vorbereitungen für eine Dienstreise.,,2026-11-09,3,from uploaded list,Verb + Präp.
 verb_prep,warnen vor (+Dat),to warn against,Der Arzt warnte ihn eindringlich vor den Risiken eines ungesunden Lebensstils.,,2026-10-18,2,,Verb + Präp.
-verb_prep,warten auf (+Akk),to wait for,Sonst hätte ich eine halbe Stunde auf den nächsten Zug warten müssen.,Otherwise I would have had to wait half an hour for the next train.,2026-11-10,2,,Verb + Präp.
+verb_prep,warten auf (+Akk),to wait for,Sonst hätte ich eine halbe Stunde auf den nächsten Zug warten müssen.,Otherwise I would have had to wait half an hour for the next train.,2026-11-29,3,,Verb + Präp.
 verb_prep,Zeit haben für (+Akk),have time for,Fadi Samet hat keine Zeit für Hobbys.,,2026-11-28,2,from uploaded list,Verb + Präp.
 verb_prep,zu Ende bringen (+Akk),finish / bring to a close,Wir müssen die Arbeit heute zu Ende bringen.,,2026-10-13,2,"functional verb phrase (Funktionsverbgefüge), from uploaded list",Verb + Präp.
 verb_prep,zu tun haben mit (+Dat),to have to do with,"Vielleicht hat es ein bisschen damit zu tun, dass ich auf einmal Bock bekommen habe, mich anzustrengen.",Maybe it has something to do with the fact that I suddenly felt like making an effort.,2026-11-11,4,,Verb + Präp.
-verb_prep,zubereiten aus (+Dat),to prepare from / to make from,"Unser Nationalgericht wird aus Kartoffeln, Zwiebeln, Schweinefleisch und Rotkohl zubereitet.",,2026-09-16,1,,Verb + Präp.
+verb_prep,zubereiten aus (+Dat),to prepare from / to make from,"Unser Nationalgericht wird aus Kartoffeln, Zwiebeln, Schweinefleisch und Rotkohl zubereitet.",,2026-11-29,2,,Verb + Präp.
 verb_prep,zum Abschluss bringen (+Akk),complete / bring to a conclusion,Das Projekt wurde letztes Jahr zum Abschluss gebracht.,,2026-11-06,3,"functional verb phrase (Funktionsverbgefüge), from uploaded list",Verb + Präp.
 verb_prep,zum Lachen bringen (+Akk),to make someone laugh,Mit seinen Geschichten brachte er die ganze Gruppe zum Lachen.,,2026-11-08,2,"functional verb phrase (Funktionsverbgefüge), from uploaded list",Verb + Präp.
 verb_prep,zur Rede stellen (+Akk),to call someone to account / to confront someone,Die Eltern stellten die Kinder zur Rede.,,2026-11-27,3,"functional verb phrase (Funktionsverbgefüge), from uploaded list",Verb + Präp.
@@ -217,7 +217,7 @@ noun_prep,die Beruhigung über (+Akk),the relief / reassurance about,"Die Beruhi
 noun_prep,die Berühmtheit für (+Akk),the fame / renown for,Die Berühmtheit Deutschlands für Autos ist weltweit ausgeprägt.,,2026-11-18,3,,Nomen + Präp.
 noun_prep,die Beschäftigung mit (+Dat)/bei (+Dat),the occupation / engagement with / at,Die Beschäftigung mit Tieren erfordert Geduld./ Eine Beschäftigung bei dieser Firma ist gut bezahlt.,,2026-11-19,3,,Nomen + Präp.
 noun_prep,die Beteiligung an (+Dat),the participation / involvement in,Die aktive Beteiligung jedes Teams an der Planung des Betriebsausflugs wird erwartet.,,2026-11-08,3,,Nomen + Präp.
-noun_prep,die Beunruhigung über (+Akk),the concern / unease about,Die Beunruhigung über das Verschwinden des Hundes war groß.,,2026-10-23,2,,Nomen + Präp.
+noun_prep,die Beunruhigung über (+Akk),the concern / unease about,Die Beunruhigung über das Verschwinden des Hundes war groß.,,2026-11-29,3,,Nomen + Präp.
 noun_prep,die Bezeichnung für (+Akk)/als (+Akk),the term / designation for / as,"Die Bezeichnung „Schrippe"" für Brötchen ist Vielen unbekannt/Seine Bezeichnung als Anwalt ist ungültig.",,2026-11-20,4,,Nomen + Präp.
 noun_prep,die Dankbarkeit für (+Akk),gratitude for,Die Patientin drückte ihre Dankbarkeit für die gute Behandlung mit einem Blumenstrauß aus.,,2026-10-28,2,,Nomen + Präp.
 noun_prep,die Eifersucht auf (+Akk),the jealousy of,Die Eifersucht auf die Kollegen seiner Frau kann der Mann nicht verbergen.,,2026-10-31,2,,Nomen + Präp.
@@ -228,8 +228,8 @@ noun_prep,die Entscheidung für/gegen/über (+Akk),decision for/against/about,Di
 noun_prep,die Entschlossenheit zu (+Dat),the determination / resolve to,Bei Bränden ist die Entschlossenheit zu schnellem Handeln äußerst wichtig.,,2026-10-28,2,,Nomen + Präp.
 noun_prep,die Enttäuschung über (+Akk),the disappointment about,Die Enttäuschung über das schlechte Wetter beeinträchtigte den Urlaub.,,2026-11-17,3,,Nomen + Präp.
 noun_prep,die Erfahrung in (+Dat)/mit (+Dat),experience in/with,Die Erfahrungen mit den Gästen im Altstadthotel haben Malaika Hadrawi sehr gefallen.,,2026-10-29,2,,Nomen + Präp.
-noun_prep,die Freiheit von (+Dat),the freedom from,Endlich habe ich die Freiheit von Geldsorgen erreicht!,,2026-10-20,2,,Nomen + Präp.
-noun_prep,die Freude auf/über (+Akk),the joy in (anticipated) / about (past),Die Freude über den Anruf der Freunde und auf deren baldigen Besuch war groß.,,2026-11-14,3,,Nomen + Präp.
+noun_prep,die Freiheit von (+Dat),the freedom from,Endlich habe ich die Freiheit von Geldsorgen erreicht!,,2026-11-29,3,,Nomen + Präp.
+noun_prep,die Freude auf/über (+Akk),the joy in (anticipated) / about (past),Die Freude über den Anruf der Freunde und auf deren baldigen Besuch war groß.,,2026-11-29,4,,Nomen + Präp.
 noun_prep,die Freundlichkeit zu/gegenüber (+Dat),friendliness to/towards,Zu den Aufgaben des Busfahrers zählt die Freundlichkeit zu den Fahrgästen./ Die Freundlichkeit der Kellnerin gegenüber den Gästen war erstaunlich.,,2026-11-15,3,,Nomen + Präp.
 noun_prep,die Freundschaft mit (+Dat)/zwischen (+Dat),friendship with/between,Die Freundschaft mit Maria ist Julia sehr wichtig./Die Freundschaft zwischen Maria und Julia ist unerschüttenich.,,2026-11-22,3,,Nomen + Präp.
 noun_prep,die Fähigkeit zu (+Dat),the ability / capacity to,Die Fähigkeit zu strategischem Denken ist in Positionen der Geschäftsführung unverzichtbar.,,2026-11-10,3,,Nomen + Präp.
@@ -329,7 +329,7 @@ other,beneiden (um) (+Akk),to envy (for),Sie beneidet ihre Schwester um ihre Sel
 other,beobachten,to observe,,,2026-10-28,2,,Wortschatz
 other,bereit zu (+Dat),ready for / willing to,Der Händler ist zu Preisverhandlungen bereit.,,2026-10-31,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,berühmt für (+Akk),famous for / renowned for,Dimitra Papadopoulous Heimatland ist berühmt für seine Geschichte.,,2026-11-04,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
-other,berühren,to touch,Andere Menschen zu berühren.,To touch other people.,2026-09-11,1,,Wortschatz
+other,berühren,to touch,Andere Menschen zu berühren.,To touch other people.,2026-11-29,2,,Wortschatz
 other,Bescheid bekommen,to be informed / to receive word,Haben Sie noch etwas Geduld. Sie bekommen bald Bescheid.,,2026-11-11,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,beschädigt,damaged,War der Akku beschädigt oder leer?,Was the battery damaged or empty?,2026-09-25,1,,Wortschatz
 other,beschäftigt mit (+Dat),busy with / occupied with,Nhan hat sich beruflich mit medizinischen Geräten beschäftigt.,,2026-11-27,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
@@ -339,7 +339,7 @@ other,besuchen (+Akk),to visit,Er besucht seine Großeltern jeden Sonntag zum Mi
 other,beteiligt an (+Dat),involved in / participating in,Sehr viele Mitarbeiter haben sich an der Organisation der Weihnachtsfeier beteiligt.,,2026-11-01,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,betreten,to enter / step onto,Betreten auf eigene Gefahr.,Enter at your own risk.,2026-11-01,2,,Wortschatz
 other,betrügen,to cheat,,,2026-11-14,2,corrected spelling 'beterügen',Wortschatz
-other,beunruhigt über (+Akk),troubled by / unsettled about,Hedda Aziz ist beunruhigt über die Nachrichten aus ihrem Heimatland.,,2026-09-29,1,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
+other,beunruhigt über (+Akk),troubled by / unsettled about,Hedda Aziz ist beunruhigt über die Nachrichten aus ihrem Heimatland.,,2026-11-29,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,bevor,before,,,2026-10-20,2,,Wortschatz
 other,bevorzugt,favored / preferred,,,2026-10-30,2,corrected from non-standard 'bevorteilt',Wortschatz
 other,bewegend,moving / touching,,,2026-11-27,2,"corrected from 'Bewegt'; note bewegt (adj) = eventful/moved, bewegend = moving/touching",Wortschatz
@@ -441,7 +441,7 @@ other,die Fotze(n),cunt(s),,,2026-10-16,2,vulgar slang — register flag,Wortsch
 other,die Förderung,the support / promotion,,,2026-11-25,2,,Wortschatz
 other,die Gefahr,the danger / risk,,,2026-10-27,2,,Wortschatz
 other,die Gegenleistung,the consideration / compensation (in return),,,2026-10-04,1,,Wortschatz
-other,die Gelegenheit,the opportunity,,,2026-08-31,1,,Wortschatz
+other,die Gelegenheit,the opportunity,,,2026-11-29,2,,Wortschatz
 other,die Gestaltung,the design,,,2026-09-27,1,"separated from Erlebnis entry, was bracketed in with it",Wortschatz
 other,die Gewalt,violence,,,2026-09-22,1,,Wortschatz
 other,die Gewohnheit,the habit,,,2026-11-01,2,,Wortschatz
@@ -456,7 +456,7 @@ other,die Menge,the quantity / amount,,,2026-09-17,1,,Wortschatz
 other,die Milbe(n),the mite(s),,,2026-11-20,2,,Wortschatz
 other,die Mispel,the medlar (fruit),,,2026-11-19,3,,Wortschatz
 other,die Mutter,the nut (hardware),,,2026-11-28,2,homonym of 'die Mutter' (mother),Wortschatz
-other,die Pfote,the paw,,,2026-09-19,1,,Wortschatz
+other,die Pfote,the paw,,,2026-11-29,2,,Wortschatz
 other,die Regierung,the government,,,2026-09-12,1,,Wortschatz
 other,die Rettung,the rescue,,,2026-09-02,1,,Wortschatz
 other,die Rückmeldung,the feedback,,,2026-09-23,1,,Wortschatz
@@ -465,7 +465,7 @@ other,die Schleife,the loop / bow,,,2026-11-18,2,,Wortschatz
 other,die Schraube,the screw,,,2026-10-18,2,,Wortschatz
 other,die Schwägerin,the sister-in-law,,,2026-11-22,3,,Wortschatz
 other,die Schätzfrage(n),the estimation question(s),,,2026-11-16,2,,Wortschatz
-other,die Seele baumeln lassen,to relax / unwind,,,2026-10-18,2,"idiom, literally 'let one's soul dangle'",Redewendung
+other,die Seele baumeln lassen,to relax / unwind,,,2026-11-29,3,"idiom, literally 'let one's soul dangle'",Redewendung
 other,die Strecke,the route / stretch,,,2026-11-28,2,,Wortschatz
 other,die Sünde(n),the sin(s),,,2026-11-04,2,corrected article/singular form,Wortschatz
 other,die Tat(en),the deed(s),,,2026-10-12,1,,Wortschatz
@@ -511,7 +511,7 @@ other,eine Verbindung/einen Zug verpassen,to miss a connection/train,Ich habe di
 other,einen Beruf ausüben,practice a profession,Fadi Samet übt den Beruf des Übersetzers aus.,,2026-09-29,1,"idiomatic verb phrase, from uploaded list",Redemittel
 other,einen Beruf ergreifen,to take up a profession,Sie wollte nach der Geburt ihres Kindes wieder einen Beruf ergreifen.,,2026-10-24,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,einen Entschluss fassen,to make a decision / to resolve,"Wir haben den Entschluss gefasst, im Sommer zu heiraten.",,2026-11-16,3,"idiomatic verb phrase, from uploaded list",Redemittel
-other,einen Fehler beheben,to fix / correct a mistake,Wir haben den Fehler behoben und werden entsprechende Maßnahmen einleiten.,,2026-10-09,1,"idiomatic verb phrase, from uploaded list",Redemittel
+other,einen Fehler beheben,to fix / correct a mistake,Wir haben den Fehler behoben und werden entsprechende Maßnahmen einleiten.,,2026-11-29,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,einen Fehler machen,make a mistake,"Ich muss zugeben, dass ich einen Fehler gemacht habe.",,2026-11-18,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,einen Fehler verzeihen,to forgive a mistake,Verzeih mir bitte den Fehler! Ich werde das nie wieder tun.,,2026-09-20,1,"idiomatic verb phrase, from uploaded list",Redemittel
 other,Einen schönen Abend noch!,Have a nice evening!,,,2026-11-19,2,,Redemittel
@@ -584,7 +584,7 @@ other,Ich bin bereit geboren.,I was born ready.,,,2026-11-04,2,,Redewendung
 other,Im Ernst?! / Ernsthaft?!,Seriously?!,,,2026-10-03,1,,Redemittel
 other,imponieren (+Dat),to impress,Ihre Fachkenntnisse imponieren mir sehr.,,2026-10-30,3,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,in Angriff nehmen,to tackle / to set about / to get started on,Nach dem Urlaub nahm sie das lang aufgeschobene Projekt endlich in Angriff.,,2026-11-22,3,"idiomatic verb phrase, from uploaded list",Redemittel
-other,in Aussicht stellen,to hold out the prospect of / to promise,Der Geschäftsführer stellte den Mitarbeitern eine Ge,,2026-11-08,2,"idiomatic verb phrase, from uploaded list",Redemittel
+other,in Aussicht stellen,to hold out the prospect of / to promise,Der Geschäftsführer stellte den Mitarbeitern eine Ge,,2026-11-29,3,"idiomatic verb phrase, from uploaded list",Redemittel
 other,in Betracht ziehen,to take into consideration / to consider,Bei der Entscheidung sollte man alle möglichen Konsequenzen in Betracht ziehen.,,2026-10-09,1,"idiomatic verb phrase, from uploaded list",Redemittel
 other,in der Lage sein,to be in a position to / to be able to,"Der Arbeitgeber erwartet, dass sie in der Lage ist, diese Aufgabe zu erfüllen.",,2026-11-05,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,in Erfahrung bringen,to find out / to ascertain,"Es gelang ihr, in Erfahrung zu bringen, wer hinter dem Projekt steckte.",,2026-10-20,2,"idiomatic verb phrase, from uploaded list",Redemittel
@@ -601,7 +601,7 @@ other,jemandem aus der Patsche helfen,to help someone out of a jam,,,2026-11-25,
 other,jemandem in der Patsche sitzen,to be in a jam,,,2026-09-05,1,corrected 'Patache' -> 'Patsche',Redewendung
 other,Jetzt reicht's!,Now that's enough!,,,2026-11-17,2,,Redemittel
 other,kapiert,understood / got it,,,2026-09-27,1,"past participle of kapieren, colloquial",Wortschatz
-other,Karriere machen,to make a career / to advance professionally,Anita möchte Karriere bei einem Modeunternehmen machen.,,2026-09-15,1,"idiomatic verb phrase, from uploaded list",Redemittel
+other,Karriere machen,to make a career / to advance professionally,Anita möchte Karriere bei einem Modeunternehmen machen.,,2026-11-29,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,kein Druck / keinen Druck,no pressure,,,2026-11-28,4,,Redemittel
 other,Keine Sorge.,No worries.,,,2026-11-02,2,,Redemittel
 other,kennen (+Akk),to know / to be familiar with,Ich kenne diese Stadt wie meine Westentasche.,,2026-11-08,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
@@ -619,7 +619,7 @@ other,langweilen (mit) (+Akk),to bore (with),Er langweilte seine Kollegen mit en
 other,leicht für (+Akk),easy for,Eine neue Sprache zu lernen ist für kleine Kinder leicht.,,2026-11-27,3,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,leihen (+Dat/+Akk),to lend / to loan,"Er lieh ihr sein Fahrrad, da ihres kaputt war.",,2026-11-26,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,lieb zu (+Dat),kind to / sweet to,Hedda Aziz' Kinder sind lieb zu Tieren.,,2026-11-06,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
-other,lieben (+Akk),to love,"Sie liebt es, am Wochenende lange auszuschlafen.",,2026-09-22,1,"governs case, no preposition (from uploaded list)",Verb + Kasus
+other,lieben (+Akk),to love,"Sie liebt es, am Wochenende lange auszuschlafen.",,2026-11-29,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,loben,to praise,,,2026-10-28,2,,Wortschatz
 other,mehrmals,several times,,,2026-10-15,2,,Wortschatz
 other,merken,to note / take note of,,,2026-10-31,2,,Wortschatz
@@ -652,7 +652,7 @@ other,"Plötzlich wurde mir klar, dass...",I suddenly realized that...,,,2026-10
 other,prägen,"to shape / to mold (character, era)",,,2026-10-20,2,,Wortschatz
 other,prägend,influential / formative,,,2026-09-26,1,,Wortschatz
 other,quietschen,to squeak,,,2026-11-24,2,,Wortschatz
-other,rechnen,to do math / calculate,Ich kann ziemlich gut rechnen.,I can do math fairly well.,2026-10-26,2,translated mixed-language original,Wortschatz
+other,rechnen,to do math / calculate,Ich kann ziemlich gut rechnen.,I can do math fairly well.,2026-11-29,3,translated mixed-language original,Wortschatz
 other,Recht haben,to be correct,Du hast Recht. Deine Argumente sind wirklich überzeugend.,,2026-11-16,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,reich an (+Dat),rich in / abundant in,Russland ist reich an Bodenschätzen.,,2026-11-15,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,relativ,relatively,Es war relativ kalt.,It was relatively cold.,2026-11-21,2,,Wortschatz
@@ -701,7 +701,7 @@ other,sich vorstellen,to imagine,"Ihr könnt euch ja schon mal überlegen, ob ih
 other,sich überschätzen,to overestimate oneself,Der Sprudelholer hat sich überschätzt.,The water-delivery guy overestimated himself.,2026-11-21,2,,Wortschatz
 other,sicher vor (+Dat),safe from / protected from,In vielen Städten fühle ich mich nicht sicher vor Taschendieben.,,2026-11-11,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,So ein Mist.,What a bummer / darn it.,,,2026-11-01,2,,Redewendung
-other,Sonst bekomme ich Ärger mit meiner anderen Chefin.,Otherwise I'll get in trouble with my other boss.,,,2026-10-23,2,corrected typo 'Sonnst',Redemittel
+other,Sonst bekomme ich Ärger mit meiner anderen Chefin.,Otherwise I'll get in trouble with my other boss.,,,2026-11-29,3,corrected typo 'Sonnst',Redemittel
 other,sorgfältig,carefully,"Alles ist sorgfältig designt, mit einem feinen, rustikalen Touch.","Everything is carefully designed, with a fine, rustic touch.",2026-10-28,2,corrected spelling,Wortschatz
 other,speziell,especially / particularly,"Die Möglichkeiten der modernen Kommunikation am Arbeitsplatz, speziell das Internet, beschäftigen immer wieder die Justiz.","The possibilities of modern workplace communication, especially the internet, repeatedly occupy the courts.",2026-10-25,2,,Wortschatz
 other,springen,to jump,Sie sprang ins Wasser.,She jumped into the water.,2026-11-15,2,,Wortschatz
@@ -776,7 +776,7 @@ other,wagen,to dare,,,2026-10-28,2,,Wortschatz
 other,Ware umtauschen,to exchange goods / to swap an item,"Können wir die Ware umtauschen, wenn wir nicht zufrieden sind?",,2026-11-14,3,"idiomatic verb phrase, from uploaded list",Redemittel
 other,Was für ein Zufall!,What a coincidence!,,,2026-11-03,2,,Redemittel
 other,Was hältst du davon?,What do you think about that?,,,2026-11-10,2,,Redemittel
-other,wasserdicht,waterproof,,,2026-11-01,2,,Wortschatz
+other,wasserdicht,waterproof,,,2026-11-29,3,,Wortschatz
 other,wechseln,to change,Die Ampel wechselte von Rot auf Grün.,The traffic light changed from red to green.,2026-11-11,3,,Wortschatz
 other,wegnehmen (+Dat/+Akk),to take away,Der Lehrer nahm dem Schüler das Handy weg.,,2026-11-15,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,wegräumen,to clear away,,,2026-11-07,2,corrected from 'Weg räumen',Wortschatz

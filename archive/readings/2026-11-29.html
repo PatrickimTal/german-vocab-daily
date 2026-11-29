@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Chefin hat vier Pfoten – Sprachgarten</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    background:#ffffff;
+    color:#304635;
+    font-family:'Sora', system-ui, sans-serif;
+    font-size:17px;
+    line-height:1.72;
+    margin:0;
+    padding:28px 20px 64px;
+  }
+  .wrap{max-width:660px;margin:0 auto;}
+  .kicker{
+    font-family:'IBM Plex Mono', ui-monospace, monospace;
+    font-size:12px;
+    letter-spacing:.11em;
+    text-transform:uppercase;
+    color:#0077c7;
+    margin:0 0 10px;
+  }
+  h1{
+    font-family:'Libre Baskerville', Georgia, serif;
+    color:#082310;
+    font-size:1.72rem;
+    line-height:1.28;
+    font-weight:700;
+    margin:0 0 12px;
+  }
+  .standfirst{
+    font-family:'Libre Baskerville', Georgia, serif;
+    font-size:1.02rem;
+    line-height:1.6;
+    color:#304635;
+    margin:0 0 16px;
+  }
+  .meta{
+    font-family:'IBM Plex Mono', ui-monospace, monospace;
+    font-size:12.5px;
+    color:#5a6f5e;
+    border-top:1px solid #e2e8e3;
+    border-bottom:1px solid #e2e8e3;
+    padding:9px 0;
+    margin:0 0 26px;
+  }
+  article p{margin:0 0 17px;}
+  article p:first-of-type::first-letter{
+    font-family:'Libre Baskerville', Georgia, serif;
+    font-size:2.9rem;
+    line-height:.9;
+    float:left;
+    margin:6px 9px 0 0;
+    color:#082310;
+  }
+  strong{font-weight:600;color:#082310;}
+  h2{
+    font-family:'Libre Baskerville', Georgia, serif;
+    color:#082310;
+    font-size:1.2rem;
+    margin:38px 0 14px;
+    padding-top:22px;
+    border-top:2px solid #082310;
+  }
+  dl{margin:0;}
+  dt{
+    font-weight:600;
+    color:#082310;
+    margin-top:14px;
+  }
+  dd{
+    margin:2px 0 0;
+    padding-left:0;
+    color:#304635;
+  }
+  dd::before{content:"→ ";color:#0077c7;}
+  a{color:#0077c7;text-decoration:none;}
+  a:hover{color:#0061b0;}
+  footer{
+    margin-top:40px;
+    font-family:'IBM Plex Mono', ui-monospace, monospace;
+    font-size:12px;
+    color:#5a6f5e;
+  }
+</style>
+
+<!-- site-header -->
+<style>
+.site-bar {
+  --site-green: #e9fae9;
+  --page-bg: #fff;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-bg-hover: rgba(255, 255, 255, 0.97);
+  --panel-bg: rgba(255, 255, 255, 0.62);
+  --panel-bg-hover: rgba(255, 255, 255, 0.82);
+
+  --ink: #082310;
+  --ink-body: #304635;
+  --ink-muted: #4b614f;
+  --ink-faint: #617865;
+
+  --blue: #0077c7;
+  --blue-hover: #0061b0;
+  --blue-text: #006eb8;
+  --article: #c56c00;
+
+  --border: #8ab091;
+  --rule: #dce9de;
+  --underline: #a8c7ad;
+
+  --chip-verb-praep-bg: #cdecff;      --chip-verb-praep-fg: #004e95;
+  --chip-verb-kasus-bg: #c2f2f8;      --chip-verb-kasus-fg: #005565;
+  --chip-redemittel-bg: #f0e4ff;      --chip-redemittel-fg: #603b93;
+  --chip-nomen-praep-bg: #c4f2cc;     --chip-nomen-praep-fg: #005222;
+  --chip-adjektiv-praep-bg: #ffe1ac;  --chip-adjektiv-praep-fg: #7b4300;
+  --chip-redewendung-bg: #ffd9d7;     --chip-redewendung-fg: #9a2733;
+  --chip-wortschatz-bg: #dce9de;      --chip-wortschatz-fg: #384e3c;
+
+  --font-serif: 'Libre Baskerville', Georgia, serif;
+  --font-sans: 'Sora', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --r-sm: 4px;
+  --r-md: 12px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+  --shadow-card: 0 12px 30px rgba(30, 70, 45, 0.1);
+
+  --pad-x: 22px;
+
+  font-family: var(--font-sans); font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased; text-align: left;
+}
+.site-bar *, .site-bar *::before, .site-bar *::after { box-sizing: border-box; }
+.site-bar header, .site-bar nav { margin: 0; border: 0; max-width: none; }
+.site-bar a { text-decoration: none; border-bottom: 0; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 10px 14px; border-radius: 12px; z-index: 100; }
+
+.site-bar {
+  background: var(--blue-text);
+  border-bottom: 1px solid var(--blue-text);
+  box-shadow: 0 2px 12px rgba(30, 70, 45, 0.06);
+}
+.site-bar { margin-bottom: 26px; }
+.site-bar :focus-visible { outline-color: #fff; }
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px var(--pad-x);
+}
+.brand { display: flex; }
+.brand__logo { display: block; height: 40px; width: auto; max-width: none; }
+.nav { display: none; }
+.nav-toggle {
+  width: 44px; height: 44px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  background: none; border: 1px solid rgba(255, 255, 255, 0.6); border-radius: var(--r-md); cursor: pointer;
+  transition: border-color 150ms ease;
+}
+.nav-toggle span { width: 18px; height: 1.5px; background: #fff; }
+.nav-toggle:hover, .nav-toggle[aria-expanded="true"] { border-color: #fff; }
+.mobile-nav { display: flex; flex-direction: column; padding: 4px var(--pad-x) 12px; gap: 2px; }
+.mobile-nav a {
+  min-height: 48px; display: flex; align-items: center;
+  padding: 0 12px; margin: 0 -12px;
+  color: #fff; font-size: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  transition: box-shadow 150ms ease;
+}
+.mobile-nav[hidden] { display: none; }
+.mobile-nav a:hover, .mobile-nav a:active { color: #fff; box-shadow: inset 0 0 0 1px #fff; }
+.mobile-nav .nav__current {
+  min-height: 48px; display: flex; align-items: center;
+  padding: 0 12px; margin: 0 -12px; font-size: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+/* current page: inverted white pill with blue text */
+.nav__current { background: #fff; color: var(--blue-text); cursor: default; }
+@media (min-width: 640px) {
+  .nav-toggle, .mobile-nav { display: none !important; }
+  .nav { display: flex; align-items: center; gap: 8px; font-size: 15px; }
+  .nav a {
+    padding: 9px 16px;
+    border: 1px solid transparent;
+    border-radius: var(--r-pill);
+    color: #fff;
+    transition: border-color 150ms ease;
+  }
+  /* hover: text stays white, a white outline appears */
+  .nav a:hover { border-color: #fff; color: #fff; }
+  .nav .nav__current {
+    padding: 9px 16px; border: 1px solid #fff; border-radius: var(--r-pill);
+  }
+  .brand__logo { height: 48px; }
+  .site-header { padding: 18px var(--pad-x); }
+  .site-bar { margin-bottom: 34px; --pad-x: 44px; }
+}
+@media (min-width: 1024px) {
+  .site-header { max-width: 1280px; margin-inline: auto; }
+  .site-bar { margin-bottom: 44px; --pad-x: 52px; }
+}
+
+.site-bar { margin-bottom: 0; }
+html body { background: #fff; }
+html body p.site-page-title {
+  font-family: 'Libre Baskerville', Georgia, serif; font-weight: 400; font-style: normal;
+  font-size: 34px; line-height: 1.1; letter-spacing: normal; text-transform: none;
+  color: #082310; margin: 0 0 18px; padding: 0; border: 0; background: none;
+}
+@media (min-width: 640px) { html body p.site-page-title { font-size: 42px; } }
+@media (min-width: 640px) { .site-bar { --pad-x: 44px; } }
+@media (min-width: 1024px) { .site-bar { --pad-x: 52px; } }
+</style>
+<!-- /site-header --></head>
+<body>
+<!-- site-header -->
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<div class="site-bar">
+<header class="site-header">
+  <a class="brand" href="../../index.html">
+    <img class="brand__logo" src="../../wortschatz_logo_white.png" width="521" height="112" alt="Täglicher Deutscher Wortschatz C1">
+  </a>
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a href="../../reading.html">Lesetext</a>
+    <a href="../../flashcards.html">Karteikarten</a>
+    <a href="../../about.html">Über das Projekt</a>
+    <a href="../../index.html">Home</a>
+  </nav>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" hidden aria-label="Hauptnavigation, mobil">
+  <a href="../../reading.html">Lesetext</a>
+  <a href="../../flashcards.html">Karteikarten</a>
+  <a href="../../about.html">Über das Projekt</a>
+  <a href="../../index.html">Home</a>
+</nav>
+</div>
+<!-- /site-header -->
+<div class="wrap">
+
+  <!-- site-header -->
+<p class="site-page-title">Lesetext</p>
+<!-- /site-header -->
+<p class="kicker">Reportage · Land &amp; Leben</p>
+  <h1>Die Chefin hat vier Pfoten</h1>
+  <p class="standfirst">Ein ehemaliger Unternehmensberater führt in der Uckermark ein Hofhotel, in dem die Gäste ihre Telefone abgeben – und eine Hündin den Tagesablauf bestimmt.</p>
+  <p class="meta">345 Wörter<span class="site-date"> · 29.11.2026</span> · Niveau C1 · Lesezeit ca. 3 Minuten</p>
+
+  <article>
+    <p>Es ist kurz nach sieben, und die eigentliche Chefin schläft noch. Sie heißt Rosa, ist neun Jahre alt und legt, sobald sie wach wird, ihre <strong>Pfote</strong> auf das Knie des erstbesten Gastes. „Wir müssen los, sie <strong>wartet</strong> jeden Morgen <strong>auf</strong> ihren Spaziergang“, sagt Marek Tillmann. „<strong>Sonst bekomme ich Ärger mit meiner anderen Chefin.</strong>“</p>
+
+    <p>Tillmann, 41, betreibt seit vier Jahren ein Hofhotel in der Uckermark. Zuvor hat er in Frankfurt <strong>Karriere gemacht</strong>, in einer Unternehmensberatung, die ihm früh den Partnertitel <strong>in Aussicht gestellt</strong> hatte. Dann machte er <strong>Schluss mit</strong> den Siebzig-Stunden-Wochen und mit der Überzeugung, Lebenszeit lasse sich <strong>rechnen</strong> wie eine Quartalsbilanz. Rechnen, versichert er, könne er nach wie vor ausgezeichnet; sein erster Geschäftsplan für den Hof sei dennoch alles andere als <strong>wasserdicht</strong> gewesen.</p>
+
+    <p>Das Konzept <strong>beruht auf</strong> einer schlichten Idee: <strong>Freiheit von</strong> ständiger Erreichbarkeit. In den Zimmern gibt es kein WLAN, dafür Wolldecken und die <strong>Gelegenheit</strong>, drei Tage lang nichts zu beweisen. Abends wird gemeinsam gekocht; das Hausgericht wird <strong>aus</strong> Kartoffeln, Zwiebeln, Schweinefleisch und Rotkohl <strong>zubereitet</strong>, nach einem Rezept der Großmutter. Gutes Brot, sagt Tillmann, <strong>erkenne</strong> man <strong>an</strong> der Kruste und am Geruch, nicht am Etikett.</p>
+
+    <p>Die Anreise verlangt Geduld: Wer den Anschluss verpasst, wartet eine Stunde auf den nächsten Bus. Vielleicht beginnt genau dort, was die Gäste später umständlich umschreiben, wenn sie sagen, sie hätten endlich <strong>die Seele baumeln lassen</strong>. Die meisten reisen mit einer diffusen <strong>Beunruhigung über</strong> die eigene Erschöpfung an; einige sind zugleich <strong>beunruhigt über</strong> Nachrichten, denen sie zu Hause stündlich folgen. Nach zwei Tagen, berichtet Tillmann, überwiege die <strong>Freude über</strong> die Stille und die <strong>Freude auf</strong> den Abend am Feuer.</p>
+
+    <p>Reibungslos verlief der Anfang nicht. Ein <strong>Fehler</strong> im Buchungssystem, der im ersten Sommer Doppelbuchungen produzierte, ließ sich rasch <strong>beheben</strong>; die Abwanderung der Jungen aus der Region nicht. Der Landkreis hat Fördermittel in Aussicht gestellt, doch Tillmann hat gelernt, auf solche Zusagen nicht zu bauen. Was ihn selbst <strong>berührt</strong>, sei ohnehin etwas anderes: Er <strong>liebt</strong> es, zuzusehen, wie Fremde am dritten Abend miteinander reden, als kennten sie sich seit Jahren. Rosa liegt dann unter dem Tisch und lässt sich von allen berühren.</p>
+  </article>
+
+  <h2>English gloss</h2>
+  <dl>
+    <dt>die Pfote</dt><dd>the paw</dd>
+    <dt>warten auf (+Akk)</dt><dd>to wait for</dd>
+    <dt>Sonst bekomme ich Ärger mit meiner anderen Chefin.</dt><dd>Otherwise I'll get in trouble with my other boss.</dd>
+    <dt>Karriere machen</dt><dd>to make a career / to advance professionally</dd>
+    <dt>in Aussicht stellen</dt><dd>to hold out the prospect of / to promise</dd>
+    <dt>Schluss machen mit (+Dat)</dt><dd>to end / finish with / to break up with</dd>
+    <dt>rechnen</dt><dd>to do math / to calculate</dd>
+    <dt>wasserdicht</dt><dd>waterproof; (figuratively) airtight</dd>
+    <dt>beruhen auf (+Dat)</dt><dd>to be grounded in / to be based on / to rest on</dd>
+    <dt>die Freiheit von (+Dat)</dt><dd>the freedom from</dd>
+    <dt>die Gelegenheit</dt><dd>the opportunity</dd>
+    <dt>zubereiten aus (+Dat)</dt><dd>to prepare from / to make from</dd>
+    <dt>erkennen an (+Dat)</dt><dd>to recognise by / to identify by</dd>
+    <dt>die Seele baumeln lassen</dt><dd>to relax / to unwind</dd>
+    <dt>die Beunruhigung über (+Akk)</dt><dd>the concern / unease about</dd>
+    <dt>beunruhigt über (+Akk)</dt><dd>troubled by / unsettled about</dd>
+    <dt>die Freude über / auf (+Akk)</dt><dd>the joy about (past) / in (anticipated)</dd>
+    <dt>einen Fehler beheben</dt><dd>to fix / correct a mistake</dd>
+    <dt>berühren</dt><dd>to touch (physically or emotionally)</dd>
+    <dt>lieben (+Akk)</dt><dd>to love</dd>
+  </dl>
+
+  <footer>Sprachgarten · Lesetraining C1</footer>
+</div>
+
+<!-- site-header -->
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function (toggle) {
+  var panel = document.getElementById(toggle.getAttribute('aria-controls'));
+  toggle.addEventListener('click', function () {
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.setAttribute('aria-label', open ? 'Menü öffnen' : 'Menü schließen');
+    if (panel) panel.hidden = open;
+  });
+});
+
+(function () {
+  var bar = document.querySelector('.site-bar');
+  if (!bar) return;
+  function firstTextTop() {
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        if (bar.contains(n) || !n.nodeValue.trim()) return NodeFilter.FILTER_SKIP;
+        var p = n.parentElement;
+        if (!p || p.closest('script,style,.skip') || !p.offsetParent) return NodeFilter.FILTER_SKIP;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var n = w.nextNode();
+    if (!n) return null;
+    var r = document.createRange(); r.selectNodeContents(n);
+    return r.getBoundingClientRect().top;
+  }
+  function fit() {
+    var cs = getComputedStyle(document.body);
+    bar.style.marginTop = '-' + cs.paddingTop;
+    bar.style.marginLeft = '-' + cs.paddingLeft;
+    bar.style.marginRight = '-' + cs.paddingRight;
+    bar.style.marginBottom = '0px';
+    var w = window.innerWidth, target = w >= 1024 ? 44 : (w >= 640 ? 34 : 26);
+    var top = firstTextTop();
+    if (top === null) return;
+    var gap = top - bar.getBoundingClientRect().bottom;
+    bar.style.marginBottom = (target - gap) + 'px';
+  }
+  fit();
+  window.addEventListener('load', fit);
+  window.addEventListener('resize', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();
+</script>
+<!-- /site-header --></body>
+</html>
