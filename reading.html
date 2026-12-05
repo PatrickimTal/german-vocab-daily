@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Der Riegel vor dem Gespräch — Sprachgarten Lesetext</title>
+<title>Wo das Eis sich zurückzieht — Sprachgarten</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -20,17 +20,18 @@
     color:var(--ink);
     font-family:'Sora', system-ui, sans-serif;
     font-size:17px;
-    line-height:1.7;
+    line-height:1.72;
+    -webkit-text-size-adjust:100%;
   }
   .wrap{
     max-width:40rem;
     margin:0 auto;
-    padding:2rem 1.15rem 4rem;
+    padding:2rem 1.15rem 3.5rem;
   }
   .kicker{
     font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:.75rem;
-    letter-spacing:.09em;
+    font-size:.72rem;
+    letter-spacing:.14em;
     text-transform:uppercase;
     color:var(--accent);
     margin:0 0 .6rem;
@@ -38,8 +39,9 @@
   h1{
     font-family:'Libre Baskerville', Georgia, serif;
     color:var(--head);
-    font-size:1.75rem;
-    line-height:1.28;
+    font-weight:700;
+    font-size:1.85rem;
+    line-height:1.26;
     margin:0 0 .5rem;
   }
   .standfirst{
@@ -51,36 +53,34 @@
   }
   .meta{
     font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:.74rem;
-    color:#5d7363;
-    border-top:1px solid #dfe8e1;
-    border-bottom:1px solid #dfe8e1;
-    padding:.5rem 0;
-    margin:0 0 1.75rem;
+    font-size:.78rem;
+    color:#6b7c6f;
+    margin:0 0 1.6rem;
+    padding-bottom:1.1rem;
+    border-bottom:1px solid #e2e8e3;
   }
-  article p{margin:0 0 1.1rem;}
+  article p{margin:0 0 1.15rem;}
   article p:first-of-type::first-letter{
     font-family:'Libre Baskerville', Georgia, serif;
-    color:var(--head);
-    font-size:3rem;
-    line-height:.85;
+    font-size:3.1rem;
+    line-height:.9;
     float:left;
     padding:.18rem .5rem .1rem 0;
+    color:var(--head);
   }
-  strong{font-weight:600;color:var(--head);}
+  strong{
+    font-weight:600;
+    color:var(--head);
+    text-decoration:none;
+    background:none;
+  }
   h2{
     font-family:'Libre Baskerville', Georgia, serif;
     color:var(--head);
     font-size:1.2rem;
-    margin:2.6rem 0 .3rem;
+    margin:2.5rem 0 1rem;
     padding-top:1.4rem;
-    border-top:2px solid #082310;
-  }
-  .gloss-note{
-    font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:.74rem;
-    color:#5d7363;
-    margin:0 0 1.2rem;
+    border-top:1px solid #e2e8e3;
   }
   dl{margin:0;}
   dt{
@@ -90,17 +90,21 @@
   }
   dd{
     margin:.1rem 0 0;
-    padding-left:.9rem;
-    border-left:2px solid #dfe8e1;
+    padding-left:0;
+    font-size:.95rem;
     color:var(--ink);
   }
-  a{color:var(--accent);}
-  a:hover{color:var(--accent-hover);}
+  dd::before{
+    content:"→ ";
+    color:var(--accent);
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{color:var(--accent-hover);text-decoration:underline;}
   footer{
-    margin-top:3rem;
+    margin-top:2.6rem;
     font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:.72rem;
-    color:#5d7363;
+    font-size:.74rem;
+    color:#6b7c6f;
   }
 </style>
 
@@ -266,90 +270,88 @@ html body p.site-page-title {
   <!-- site-header -->
 <p class="site-page-title">Lesetext</p>
 <!-- /site-header -->
-<p class="kicker">Feuilleton · Reportage</p>
-  <h1>Der Riegel vor dem Gespräch</h1>
-  <p class="standfirst">Ein anonymes Paket in einer Münchner Kindertagesstätte zeigt, wie leise das Misstrauen in den Alltag der Institutionen sickert — und wie mühsam es sich wieder vertreiben lässt.</p>
-  <p class="meta">352 Wörter<span class="site-date"> · 04.12.2026</span> · Niveau C1 · Lesezeit ca. 3 Minuten</p>
+<p class="kicker">Reportage · Alpen</p>
+  <h1>Wo das Eis sich zurückzieht</h1>
+  <p class="standfirst">Eine Bergführerin im Ötztal erlebt den Klimawandel nicht als Statistik, sondern als tägliche Arbeitsgrundlage — und als Streitthema im eigenen Dorf.</p>
+  <p class="meta">316 Wörter<span class="site-date"> · 05.12.2026</span> · Niveau C1 · Lesezeit ca. 3 Minuten</p>
 
   <article>
-    <p>Anscheinend wurde das Paket bereits Mitte September <strong>zugestellt</strong>; gefunden hat die Leiterin einer Kindertagesstätte im Münchner Norden es erst vergangene Woche, hinter dem Fahrradschuppen. Der <strong>Inhalt von</strong> jener anonymen Sendung ließ sie fassungslos zurück: dreihundert Hochglanzbroschüren, in denen <strong>Verschwörungstheorien</strong> über Impfungen, Mobilfunk und angeblich ferngesteuerte Behörden aneinandergereiht waren.</p>
+    <p>Der Nebel <strong>schleicht</strong> über die Moräne, als Hanna Brunnthaler die <strong>Kapuze</strong> ihrer Jacke hochzieht und mit dem Stock auf das graue Feld unter uns deutet. „Bis hierher reichte der <strong>Gletscher</strong>, als ich das erste Mal heraufgestiegen bin." Der Untergrund, auf dem wir stehen, <strong>besteht aus</strong> poliertem Geröll, feinem Sand und ein paar Flechten, die sich zaghaft angesiedelt haben.</p>
 
-    <p>Die Einrichtung ist im Viertel <strong>bekannt für</strong> ihre offene Pädagogik. Die <strong>Unterteilung in</strong> vier altersgemischte Gruppen hat sich bewährt, jedes Kind hat eine feste <strong>Bezugserzieherin</strong>, und die <strong>Beteiligung</strong> der Eltern <strong>an</strong> Festen, Ausflügen und Gartendiensten gilt als vorbildlich. „Ich <strong>erinnere mich an</strong> keinen vergleichbaren Vorfall in zwanzig Dienstjahren“, sagt die Leiterin, die ihren Namen nicht in der Zeitung lesen möchte.</p>
+    <p>Seit vierundzwanzig Jahren <strong>übt</strong> die Fünfzigjährige <strong>den Beruf</strong> der Bergführerin <strong>aus</strong>; sie <strong>zählt zu</strong> den wenigen Frauen, die in diesem Tal eine eigene Agentur führen. Ihr <strong>Alltag</strong> beginnt um vier Uhr morgens und endet selten vor Einbruch der Dunkelheit. Dass sie Jahr für Jahr weniger Eis zu sehen <strong>bekommt</strong>, formuliert sie nüchtern wie einen Befund. Die <strong>Trauer über</strong> das Verschwinden einer Landschaft, die sie besser kennt als ihre eigene Wohnung, überlässt sie den Abenden.</p>
 
-    <p>Man könnte die Sendung als Kuriosität abtun. Doch die Erzieherinnen berichten, dass einzelne Mütter und Väter seit Monaten am Gartenzaun <strong>genüsslich</strong> über „die da oben“ <strong>schwurbeln</strong>. Ein Vater habe dem Gesundheitsamt jede Auskunft über den Impfstatus seiner Tochter <strong>verweigert</strong>; eine Mutter verlangte, das Mittagessen künftig ohne „Chemie“ zuzubereiten.</p>
+    <p>Im Dorf wird darüber anders gesprochen. Manche <strong>zweifeln an</strong> den Messreihen der Glaziologen, andere an der Vernunft der Gäste. „<strong>Das ist doch Quatsch!</strong>", rief ein Hotelier bei der letzten Gemeindeversammlung, als von einer <strong>Entscheidung gegen</strong> den weiteren Ausbau der Liftanlagen die Rede war. Brunnthaler hat ihm damals ruhig <strong>zugehört</strong>, ohne zu widersprechen. <strong>Böse auf</strong> ihn sei sie nicht, sagt sie; sie habe ihm den Ausbruch längst <strong>verziehen</strong>. Man <strong>trifft</strong> einander ohnehin jeden Freitag beim Stammtisch.</p>
 
-    <p>Als eine Sozialwissenschaftlerin der Stadt im Frühjahr Eltern mehrerer Einrichtungen <strong>befragte</strong>, zeigte sich ein ambivalentes Bild. Die meisten waren <strong>erstaunt über</strong> den schroffen Ton, der sich in die Elternchats geschlichen hat; viele <strong>fürchten sich vor</strong> der offenen Auseinandersetzung und schweigen deshalb lieber. Dass das Misstrauen gegenüber Institutionen wächst — <strong>unabhängig von</strong> Bildungsgrad und Einkommen —, ist seit Jahren dokumentiert.</p>
+    <p>Dass viele junge Leute aus der Umgebung heute <strong>Beschäftigung in</strong> Hotels, Skischulen und Liftgesellschaften <strong>finden</strong>, hält sie für selbstverständlich; wovon sonst solle eine Region leben, deren Böden kaum etwas hergeben. Nur wünsche sie sich Gäste, die ernsthaft <strong>interessiert an</strong> der Geschichte dieser Höhenlagen seien und nicht bloß an einem Foto. Ihr <strong>Stolz auf</strong> die eigene Unabhängigkeit ist unüberhörbar.</p>
 
-    <p>Die Leiterin ist dennoch <strong>überzeugt von</strong> der Kraft des persönlichen Gesprächs. Jeden Donnerstagnachmittag <strong>steht</strong> sie den Familien <strong>für</strong> Einzelgespräche <strong>zur Verfügung</strong>, und sie beginnt stets mit derselben Frage: „Welchen <strong>Eindruck haben</strong> Sie eigentlich <strong>von</strong> unserer Arbeit?“ Oft, sagt sie, folge darauf eine lange Pause — und dann ein Gespräch, das keiner Broschüre bedarf.</p>
-
-    <p>Das Jugendamt hat den Vorfall <strong>zur Kenntnis genommen</strong>, mehr nicht; die Broschüren liegen im Altpapier. Die eigentliche Frage aber bleibt: Wie hält man eine Tür offen, durch die auch Unsinn hereinweht? Ein Schloss kennt seinen <strong>Bolzen</strong>, eine Haustür ihren <strong>Riegel</strong>. Im Gespräch jedoch, so die Leiterin, dürfe es beides nicht geben — wer zusperrt, überlässt das Feld denen, die das Paket geschickt haben.</p>
+    <p>Irgendwann werde sie <strong>mit</strong> dem Führen <strong>aufhören</strong> müssen, sagt Brunnthaler, dann sei ein Jüngerer dran. Bereut habe sie nichts: die Entscheidung für dieses Leben habe sie mit zwanzig getroffen, und sie würde sie wieder so treffen. Dann dreht sie sich um und steigt los, bevor der Nebel den Weg endgültig verschluckt.</p>
   </article>
 
   <h2>English gloss</h2>
-  <p class="gloss-note">in order of first appearance in the text</p>
   <dl>
-    <dt>zustellen</dt>
-    <dd>to deliver (mail, a parcel)</dd>
+    <dt>schleichen</dt>
+    <dd>to sneak / creep / tiptoe</dd>
 
-    <dt>der Inhalt von (+ Dat)</dt>
-    <dd>the content / contents of</dd>
+    <dt>die Kapuze</dt>
+    <dd>the hood</dd>
 
-    <dt>die Verschwörungstheorie</dt>
-    <dd>the conspiracy theory</dd>
+    <dt>der Gletscher</dt>
+    <dd>the glacier</dd>
 
-    <dt>bekannt für (+ Akk) / bekannt mit (+ Dat)</dt>
-    <dd>known for (something) / acquainted, familiar with (someone)</dd>
+    <dt>bestehen aus (+ Dat)</dt>
+    <dd>to consist of / to be made up of</dd>
 
-    <dt>die Unterteilung in (+ Akk/Dat)</dt>
-    <dd>the division / subdivision into</dd>
+    <dt>einen Beruf ausüben</dt>
+    <dd>to practise a profession</dd>
 
-    <dt>die Bezugserzieherin (-nen)</dt>
-    <dd>the key / reference caregiver (in a nursery or daycare centre)</dd>
+    <dt>zählen zu (+ Dat)</dt>
+    <dd>to count among / to be considered as</dd>
 
-    <dt>die Beteiligung an (+ Dat)</dt>
-    <dd>the participation / involvement in</dd>
+    <dt>der Alltag</dt>
+    <dd>everyday life</dd>
 
-    <dt>sich erinnern an (+ Akk)</dt>
-    <dd>to remember</dd>
+    <dt>bekommen</dt>
+    <dd>to get / receive (neutral)</dd>
 
-    <dt>genüsslich</dt>
-    <dd>with relish, savouring (what one is doing or saying)</dd>
+    <dt>die Trauer über (+ Akk)</dt>
+    <dd>the grief / sadness about</dd>
 
-    <dt>schwurbeln</dt>
-    <dd>to talk nonsense; to spout pseudoscience or conspiracy talk</dd>
+    <dt>zweifeln an (+ Dat)</dt>
+    <dd>to doubt / to have doubts about</dd>
 
-    <dt>verweigern (+ Dat/+ Akk)</dt>
-    <dd>to refuse, to deny (someone something)</dd>
+    <dt>Das ist doch Quatsch!</dt>
+    <dd>That's nonsense!</dd>
 
-    <dt>befragen (+ Akk)</dt>
-    <dd>to question, to interview, to survey</dd>
+    <dt>die Entscheidung für/gegen/über (+ Akk)</dt>
+    <dd>decision for / against / about</dd>
 
-    <dt>erstaunt über (+ Akk)</dt>
-    <dd>astonished at, surprised by</dd>
+    <dt>zuhören</dt>
+    <dd>to listen</dd>
 
-    <dt>sich fürchten vor (+ Dat)</dt>
-    <dd>to be afraid of, to fear</dd>
+    <dt>böse auf (+ Akk)</dt>
+    <dd>angry at / cross with</dd>
 
-    <dt>unabhängig von (+ Dat)</dt>
-    <dd>independent of, regardless of</dd>
+    <dt>verzeihen (+ Dat / + Akk)</dt>
+    <dd>to forgive</dd>
 
-    <dt>überzeugt von (+ Dat)</dt>
-    <dd>convinced of, certain about</dd>
+    <dt>treffen (+ Akk)</dt>
+    <dd>to meet / to encounter</dd>
 
-    <dt>zur Verfügung stehen für (+ Akk)</dt>
-    <dd>to be available for</dd>
+    <dt>Beschäftigung finden in (+ Dat)</dt>
+    <dd>to find occupation / employment in</dd>
 
-    <dt>einen guten/schlechten Eindruck haben von (+ Dat)</dt>
-    <dd>to have a good/bad impression of</dd>
+    <dt>interessiert an (+ Dat)</dt>
+    <dd>interested in</dd>
 
-    <dt>zur Kenntnis nehmen</dt>
-    <dd>to take note of, to acknowledge (officially)</dd>
+    <dt>der Stolz auf (+ Akk)</dt>
+    <dd>pride in</dd>
 
-    <dt>der Bolzen / der Riegel</dt>
-    <dd>the bolt (of a lock) / the bolt, bar (of a door)</dd>
+    <dt>aufhören mit (+ Dat)</dt>
+    <dd>to stop / to cease</dd>
   </dl>
 
-  <footer>Sprachgarten · Lesetext C1 · 352 Wörter</footer>
+  <footer>Sprachgarten · Lesetext C1 · alle Zielwörter beim ersten Vorkommen hervorgehoben</footer>
+
 </div>
 
 <!-- site-header -->
