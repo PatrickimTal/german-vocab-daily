@@ -1,8 +1,8 @@
 type,german,english,example_de,example_en,date_last_used,times_used,notes,subtype
 verb_prep,abhängen von (+Dat),to depend on,"Ob wir den Ausflug machen, hängt vom Wetter ab.",,2026-11-04,4,,Verb + Präp.
 verb_prep,Abschied nehmen von (+Dat),to say goodbye to / to take one's leave of,Toma Popescu musste wegen der hohen Arbeitslosigkeit Abschied von seiner Heimat nehmen.,,2026-11-28,3,from uploaded list,Verb + Präp.
-verb_prep,Abstand halten von (+Dat),to keep one's distance from,"Halten Sie Abstand von den Baumaschinen, damit Sie sich nicht verletzen",,2026-11-03,2,from uploaded list,Verb + Präp.
-verb_prep,achten auf (+Akk),to pay attention to / to watch out for,Worauf sollte man bei der Berufswahl achten?,,2026-11-06,3,,Verb + Präp.
+verb_prep,Abstand halten von (+Dat),to keep one's distance from,"Halten Sie Abstand von den Baumaschinen, damit Sie sich nicht verletzen",,2026-12-09,3,from uploaded list,Verb + Präp.
+verb_prep,achten auf (+Akk),to pay attention to / to watch out for,Worauf sollte man bei der Berufswahl achten?,,2026-12-09,4,,Verb + Präp.
 verb_prep,anfangen mit (+Dat),to start with / to begin with,Wann haben Sie mit dem Deutschlernen angefangen?,,2026-10-26,2,,Verb + Präp.
 verb_prep,Angst haben vor (+Dat),be afraid of,Wovor haben Sie Angst?,,2026-10-15,2,from uploaded list,Verb + Präp.
 verb_prep,Angst machen (+Dat),to frighten / scare someone,Schnelles Autofahren macht ihr Angst.,,2026-12-07,3,from uploaded list,Verb + Präp.
@@ -31,7 +31,7 @@ verb_prep,bitten um (+Akk),to ask for / to request,Malaika Hadrawi bittet eine K
 verb_prep,bleiben bei (+Dat),to remain,Trotz des Drucks blieb er bei seiner ursprünglichen Entscheidung.,,2026-11-23,3,,Verb + Präp.
 verb_prep,den Bedarf decken an (+Dat),to meet / cover the demand for,Unsere Firma kann den Bedarf an den neuen Smartphones nicht decken. Die Nachfrage ist zu groß.,,2026-12-02,4,from uploaded list,Verb + Präp.
 verb_prep,denken an (+Akk),to think of / to think about,Denken Sie an den Lebenslauf?,,2026-12-02,3,,Verb + Präp.
-verb_prep,diskutieren mit (+Dat),to discuss with (a person),Die Mitarbeiter diskutieren mit der Personalleiterin.,,2026-10-20,2,,Verb + Präp.
+verb_prep,diskutieren mit (+Dat),to discuss with (a person),Die Mitarbeiter diskutieren mit der Personalleiterin.,,2026-12-09,3,,Verb + Präp.
 verb_prep,diskutieren über (+Akk),to discuss / to debate (a topic),Worüber diskutiert ihr denn gerade?,,2026-12-02,2,,Verb + Präp.
 verb_prep,ein Gespräch führen mit (+Dat)/über (+Akk),have a conversation with/about,Der Vater führte ein langes Gespräch mit seiner Tochter über ihre beruflichen Ziele.,,2026-09-24,1,from uploaded list,Verb + Präp.
 verb_prep,ein Gutes tun (+Dat),to do someone good / to be beneficial to,Die frische Luft und die Bewegung haben ihr sichtlich ein Gutes getan.,,2026-11-16,3,from uploaded list,Verb + Präp.
@@ -40,7 +40,7 @@ verb_prep,eine Bedingung stellen an (+Akk),to place a condition on,"An unser Ges
 verb_prep,eine Rolle spielen für (+Akk),to play a role for / to matter to,Die Leistung des Mitarbeiters spielt für den Erfolg der Firma eine große Rolle.,,2026-11-19,3,from uploaded list,Verb + Präp.
 verb_prep,einen Antrag stellen bei (+Dat) auf (+Akk),to submit an application to … for,Sie stellt bei der Bundesagentur für Arbeit einen Antrag auf eine Umschulung zur Verkäuferin,,2026-11-05,2,from uploaded list,Verb + Präp.
 verb_prep,einen Eindruck gewinnen von (+Dat),to gain an impression of / to get a sense of,Im Altstadthotel hat Malaika Hadrawi einen Eindruck von der Arbeit im Hotel gewonnen.,,2026-11-08,3,from uploaded list,Verb + Präp.
-verb_prep,einen Gefallen tun (+Dat),to do someone a favour,Fadi hat Malaika einen Gefallen getan. Er hat auf ihren Sohn aufgepasst.,,2026-11-08,2,from uploaded list,Verb + Präp.
+verb_prep,einen Gefallen tun (+Dat),to do someone a favour,Fadi hat Malaika einen Gefallen getan. Er hat auf ihren Sohn aufgepasst.,,2026-12-09,3,from uploaded list,Verb + Präp.
 verb_prep,einen guten/schlechten Eindruck haben von (+Dat),to have a good/bad impression of,Welchen Eindruck haben Sie von dem Bewerber?,,2026-12-04,4,from uploaded list,Verb + Präp.
 verb_prep,einen guten/schlechten Eindruck hinterlassen bei (+Dat),to leave a good/bad impression on,"Er hat einen guten Eindruck bei mir hinterlassen. Ich denke, wir sollten ihn einstellen.",,2026-11-28,2,from uploaded list,Verb + Präp.
 verb_prep,einen guten/schlechten Eindruck machen auf (+Akk),to make a good/bad impression on,Du machst heute einen schlechten Eindruck auf mich. Bist du krank?,,2026-11-26,3,from uploaded list,Verb + Präp.
@@ -104,7 +104,7 @@ verb_prep,sein Wort geben (+Dat),to give one's word to,"Ich gebe Ihnen mein Wort
 verb_prep,seine Hilfe anbieten (+Dat),to offer one's help to,Fadi Samet bietet Flüchtlingen seine Hilfe an.,,2026-11-13,3,from uploaded list,Verb + Präp.
 verb_prep,sich anpassen an (+Akk),to adapt to / to adjust to,In einem fremden Land sollte man sich an die wichtigen Gepflogenheiten anpassen.,,2026-12-06,3,,Verb + Präp.
 verb_prep,sich anschleichen an (+Akk),to sneak up on,,,2026-10-25,3,corrected from 'sich schlichen an' — infinitive is sich anschleichen,Verb + Präp.
-verb_prep,sich aufregen über (+Akk),to get worked up about / to be annoyed about,Die Menschen regen sich über die hohen Benzinpreise auf.,,2026-11-20,3,,Verb + Präp.
+verb_prep,sich aufregen über (+Akk),to get worked up about / to be annoyed about,Die Menschen regen sich über die hohen Benzinpreise auf.,,2026-12-09,4,,Verb + Präp.
 verb_prep,sich bedanken bei (+Dat),to thank (a person),Hedda Aziz bedankt sich bei der Sozialarbeiterin für die Hilte.,,2026-11-02,2,,Verb + Präp.
 verb_prep,sich bedanken für (+Akk),to say thank you for / to express gratitude for,Ich möchte mich für deine Hilfe bedanken.,,2026-12-08,3,,Verb + Präp.
 verb_prep,sich begnügen mit (+Dat),to make due with,"Da das Budget knapp war, begnügte er sich mit einer einfachen Unterkunft.",,2026-11-30,3,,Verb + Präp.
@@ -198,7 +198,7 @@ noun_prep,der Neid auf (+Akk),the envy of,Neid auf seine Nachbarn ist Nhan Nguye
 noun_prep,der Nutzen für (+Akk),the benefit / use for,Bei unseren neuen Produkten muss der Nutzen für die Gesundheit hervorgehoben werden.,,2026-12-02,3,,Nomen + Präp.
 noun_prep,der Protest gegen (+Akk),protest against,Der Protest der Belegschaft gegen die Lohnkürzungen hat nichts genützt.,,2026-11-20,4,,Nomen + Präp.
 noun_prep,der Reichtum an (+Dat),the richness / abundance of,Deutschland ist für seinen Reichtum an Wasser bekannt.,,2026-12-06,3,,Nomen + Präp.
-noun_prep,der Schaden für (+Akk),the damage / harm to,Der Schaden für das Unternehmen beträgt 25.000 €.,,2026-11-03,3,,Nomen + Präp.
+noun_prep,der Schaden für (+Akk),the damage / harm to,Der Schaden für das Unternehmen beträgt 25.000 €.,,2026-12-09,4,,Nomen + Präp.
 noun_prep,der Stolz auf (+Akk),pride in,Petra Münzbergs Stolz auf ihre finanzielle Unabhängigkeit ist groß.,,2026-12-05,4,,Nomen + Präp.
 noun_prep,der Traum von (+Akk),dream of,Caroline Youssi möchte ihren Traum von einer Reise nach Paris verwirklichen.,,2026-11-30,4,,Nomen + Präp.
 noun_prep,der Zusammenhang,context / connection,,,2026-11-13,4,commonly used with 'mit' (Zusammenhang mit),Nomen + Präp.
@@ -208,7 +208,7 @@ noun_prep,die Abhängigkeit von (+Dat),the dependence on,Die Abhängigkeit vom G
 noun_prep,die Aggressivität zu (+Dat)/gegen (+Akk),the aggressiveness towards,"Weder die Aggressivität von Kunden zu Verkäufern, noch die von Verkäufern gegen Kunden ist tolerierbar.",,2026-10-25,3,,Nomen + Präp.
 noun_prep,die Angewiesenheit auf (+Akk),the dependence / reliance on,Die Angewiesenheit auf Sozialleistungen belastet den Familienvater.,,2026-11-28,3,,Nomen + Präp.
 noun_prep,die Anwesenheit bei (+Dat),the presence at,Für alle Auszubildenden ist die Anwesenheit bei dieser Veranstaltung verpflichtend,,2026-12-08,4,,Nomen + Präp.
-noun_prep,die Armut an (+Dat),the lack / poverty of,Die Armut an Lebensmitteln und Trinkwasser ist in vielen ländern ein ernstes Problem.,,2026-10-30,2,,Nomen + Präp.
+noun_prep,die Armut an (+Dat),the lack / poverty of,Die Armut an Lebensmitteln und Trinkwasser ist in vielen ländern ein ernstes Problem.,,2026-12-09,3,,Nomen + Präp.
 noun_prep,die Begeisterung von (+Dat)/für (+Dat),the enthusiasm for,Die Begeisterung von Toma Popescu für Fußball ist groß.,,2026-11-26,3,,Nomen + Präp.
 noun_prep,die Bekanntheit bei (+Dat)/für (+Akk),the fame / recognition among / for,Manchmal ist Fadi Samet seine Bekanntheit bei den Flüchtlingen für seine guten Übersetzungen zu viel,,2026-11-03,3,,Nomen + Präp.
 noun_prep,die Beliebtheit bei (+Dat),the popularity with,Süßigkeiten sind für ihre Beliebtheit bei Kindern bekannt.,,2026-10-04,2,,Nomen + Präp.
@@ -256,7 +256,7 @@ noun_prep,die Trauer über (+Akk),the grief / sadness about,Die Trauer über den
 noun_prep,die Traurigkeit über (+Akk),sadness about,Die Traurigkeit über den Verlust der Arbeitsstelle hat sie mittlerweile überwunden.,,2026-10-19,2,,Nomen + Präp.
 noun_prep,die Unabhängigkeit von (+Dat),independence from,Die finanzielle Unabhängigkeit von ihrem Mann ist der neuen Kollegin wichtig.,,2026-11-16,4,,Nomen + Präp.
 noun_prep,die Unannehmlichkeit für (+Akk),the inconvenience / trouble for,Die Verspätung des Zuges verursachte Unannehmlichkeiten für die Reisenden.,,2026-12-02,4,,Nomen + Präp.
-noun_prep,die Unbeliebtheit bei (+Dat),the unpopularity with,Die Unbeliebheit von Routineaufgaben bei einigen Mitarbeitern ist bekannt.,,2026-11-13,4,,Nomen + Präp.
+noun_prep,die Unbeliebtheit bei (+Dat),the unpopularity with,Die Unbeliebheit von Routineaufgaben bei einigen Mitarbeitern ist bekannt.,,2026-12-09,5,,Nomen + Präp.
 noun_prep,die Unerfahrenheit in (+Dat),the inexperience in,Seine anfängliche Unerfahrenheit im Führen von Beratungsgesprächen war für Fayyad Hadji ein Problem.,,2026-11-18,3,,Nomen + Präp.
 noun_prep,die Unfreundlichkeit zu (+Dat),unfriendliness to,Die Unfreundlichkeit mancher Gäste zum Hotelpersonal ärgern Malaika Hadrawi.,,2026-11-02,2,,Nomen + Präp.
 noun_prep,die Unglücklichkeit über (+Akk),unhappiness about,Seine Unglücklichkeit über den Verlust seiner Arbeitsstelle kann kaum etwas lindern.,,2026-10-25,2,,Nomen + Präp.
@@ -356,7 +356,7 @@ other,bürgerlich,middle-class / bourgeois,,,2026-10-27,2,corrected gloss — cl
 other,dankbar für (+Akk),grateful for / thankful for,Fayyad Hadji ist seinen Kollegen für ihre Hilfsbereitschaft dankbar.,,2026-12-02,3,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,"Danke, ebenfalls! / Danke, gleichfalls!","Thanks, likewise!",,,2026-10-06,1,,Redemittel
 other,danken (für) (+Dat),to thank (for),Er dankte ihr herzlich für ihre Hilfe beim Umzug.,,2026-11-02,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
-other,das Amt,the position / office,,,2026-10-02,1,,Wortschatz
+other,das Amt,the position / office,,,2026-12-09,2,,Wortschatz
 other,das Arschloch,asshole,,,2026-11-19,3,vulgar slang — register flag,Wortschatz
 other,das Bedürfnis / die Bedürfnisse,the need(s),,,2026-10-25,2,,Wortschatz
 other,das Befinden,the state of health / well-being,,,2026-11-28,2,,Wortschatz
@@ -383,7 +383,7 @@ other,den Kürzeren ziehen,to come off worse / to lose out,"In der Verhandlung z
 other,den Umsatz steigern,to increase turnover / sales,Die Firma konnte im letzten Jahr den Umsatz um 3% steigern.,,2026-11-25,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,dennoch,nevertheless,,,2026-11-21,3,,Wortschatz
 other,der Alltag,everyday life,,,2026-12-05,3,,Wortschatz
-other,der Ausdruck,the expression,,,2026-11-02,2,,Wortschatz
+other,der Ausdruck,the expression,,,2026-12-09,3,,Wortschatz
 other,der Außenbereich,the outside area,,,2026-11-24,2,,Wortschatz
 other,der Begriff,the term / concept,,,2026-12-08,3,merged duplicate,Wortschatz
 other,der Bereich / das Gebiet,the area,,,2026-11-28,3,merged duplicates,Wortschatz
@@ -440,7 +440,7 @@ other,die Folge,the consequence,,,2026-10-18,2,corrected article from 'das Folge
 other,die Fotze(n),cunt(s),,,2026-10-16,2,vulgar slang — register flag,Wortschatz
 other,die Förderung,the support / promotion,,,2026-11-25,2,,Wortschatz
 other,die Gefahr,the danger / risk,,,2026-10-27,2,,Wortschatz
-other,die Gegenleistung,the consideration / compensation (in return),,,2026-10-04,1,,Wortschatz
+other,die Gegenleistung,the consideration / compensation (in return),,,2026-12-09,2,,Wortschatz
 other,die Gelegenheit,the opportunity,,,2026-11-29,2,,Wortschatz
 other,die Gestaltung,the design,,,2026-12-02,2,"separated from Erlebnis entry, was bracketed in with it",Wortschatz
 other,die Gewalt,violence,,,2026-09-22,1,,Wortschatz
@@ -459,10 +459,10 @@ other,die Mutter,the nut (hardware),,,2026-11-28,2,homonym of 'die Mutter' (moth
 other,die Pfote,the paw,,,2026-11-29,2,,Wortschatz
 other,die Regierung,the government,,,2026-09-12,1,,Wortschatz
 other,die Rettung,the rescue,,,2026-12-01,2,,Wortschatz
-other,die Rückmeldung,the feedback,,,2026-09-23,1,,Wortschatz
+other,die Rückmeldung,the feedback,,,2026-12-09,2,,Wortschatz
 other,die Scham,the shame,,,2026-11-22,2,,Wortschatz
 other,die Schleife,the loop / bow,,,2026-11-18,2,,Wortschatz
-other,die Schraube,the screw,,,2026-10-18,2,,Wortschatz
+other,die Schraube,the screw,,,2026-12-09,3,,Wortschatz
 other,die Schwägerin,the sister-in-law,,,2026-11-22,3,,Wortschatz
 other,die Schätzfrage(n),the estimation question(s),,,2026-11-16,2,,Wortschatz
 other,die Seele baumeln lassen,to relax / unwind,,,2026-11-29,3,"idiom, literally 'let one's soul dangle'",Redewendung
@@ -600,7 +600,7 @@ other,jemals,ever,Hast du jemals Teig gemacht?,Have you ever made dough?,2026-09
 other,jemandem aus der Patsche helfen,to help someone out of a jam,,,2026-11-25,2,corrected 'Patache' -> 'Patsche',Redewendung
 other,jemandem in der Patsche sitzen,to be in a jam,,,2026-09-05,1,corrected 'Patache' -> 'Patsche',Redewendung
 other,Jetzt reicht's!,Now that's enough!,,,2026-12-08,3,,Redemittel
-other,kapiert,understood / got it,,,2026-12-03,2,"past participle of kapieren, colloquial",Wortschatz
+other,kapiert,understood / got it,,,2026-12-09,3,"past participle of kapieren, colloquial",Wortschatz
 other,Karriere machen,to make a career / to advance professionally,Anita möchte Karriere bei einem Modeunternehmen machen.,,2026-11-29,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,kein Druck / keinen Druck,no pressure,,,2026-11-28,4,,Redemittel
 other,Keine Sorge.,No worries.,,,2026-11-02,2,,Redemittel
@@ -608,7 +608,7 @@ other,kennen (+Akk),to know / to be familiar with,Ich kenne diese Stadt wie mein
 other,kennzeichnen,to label / mark / tag,Er kennzeichnet den Lebensmittelbehälter.,He labels the food container.,2026-11-06,3,,Wortschatz
 other,kichern,to giggle,,,2026-11-28,2,,Wortschatz
 other,klappen,to work out / go smoothly,Das klappt.,That works / that'll do.,2026-10-16,2,also means 'to fold',Wortschatz
-other,klauen,to steal / swipe,,,2026-11-05,2,colloquial; corrected from past-tense 'klauten',Wortschatz
+other,klauen,to steal / swipe,,,2026-12-09,3,colloquial; corrected from past-tense 'klauten',Wortschatz
 other,knabbern,to nibble,,,2026-12-02,3,,Wortschatz
 other,knallen,to bang / to pop,,,2026-12-06,3,,Wortschatz
 other,knusprig,crunchy,,,2026-11-23,2,,Wortschatz
@@ -687,7 +687,7 @@ other,seden (+Dat/+Akk),to send / to transmit,Die Redaktion sendete dem Autor ei
 other,sehen (+Akk),to see,"Hast du gesehen, wie er das Problem in wenigen Minuten gelöst hat?",,2026-11-30,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,seit Langem,for a long time,,,2026-10-17,2,,Wortschatz
 other,seltsam,unusual / strange,,,2026-11-16,2,,Wortschatz
-other,seufzen,to sigh,,,2026-11-24,3,,Wortschatz
+other,seufzen,to sigh,,,2026-12-09,4,,Wortschatz
 other,sich befinden,to be located / situated,,,2026-09-25,1,,Wortschatz
 other,sich dehnen,to stretch,,,2026-11-06,2,,Wortschatz
 other,sich erbarmen,to have mercy / show mercy,,,2026-10-15,2,reflexive verb; noun is das Erbarmen (mercy),Wortschatz
@@ -706,7 +706,7 @@ other,sorgfältig,carefully,"Alles ist sorgfältig designt, mit einem feinen, ru
 other,speziell,especially / particularly,"Die Möglichkeiten der modernen Kommunikation am Arbeitsplatz, speziell das Internet, beschäftigen immer wieder die Justiz.","The possibilities of modern workplace communication, especially the internet, repeatedly occupy the courts.",2026-10-25,2,,Wortschatz
 other,springen,to jump,Sie sprang ins Wasser.,She jumped into the water.,2026-11-15,2,,Wortschatz
 other,spürbar,noticeable,"Das ist spürbar für Menschen, die hier in Deutschland leben, die hier arbeiten.",That's noticeable for people who live and work here in Germany.,2026-11-13,2,merged duplicate entry,Wortschatz
-other,stets,always,Er war stets kalt.,He was always cold.,2026-11-12,3,,Wortschatz
+other,stets,always,Er war stets kalt.,He was always cold.,2026-12-09,4,,Wortschatz
 other,stolz auf (+Akk),proud of,Hedda Aziz ist stolz auf ihre Kinder.,,2026-11-02,2,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
 other,stur,stubborn,,,2026-10-30,2,,Wortschatz
 other,tapfer,brave,,,2026-11-23,2,,Wortschatz
@@ -787,7 +787,7 @@ other,"Wir freuen uns, Sie zu sehen.",We look forward to seeing you.,,,2026-10-2
 other,wirken,to seem,Das wirkt sehr echt.,That seems very real.,2026-11-17,2,,Wortschatz
 other,wohl,probably / likely,,,2026-11-19,2,,Wortschatz
 other,wutend auf (+Akk)/über (+Akk),furious at / angry about,Der Gast war wegen der langen Wartezeit wütend auf den Kellner./ Fayyad Hadji ist wütend über seine Kündigung.,,2026-12-07,3,"adjective + preposition (fixed collocation, from uploaded list)",Adjektiv + Präp.
-other,während,while / during,,,2026-11-02,3,,Wortschatz
+other,während,while / during,,,2026-12-09,4,,Wortschatz
 other,wünschen (+Dat/+Akk),to wish,Ich wünsche dir viel Erfolg bei deiner Prüfung.,,2026-09-29,1,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,wütend,angry,,,2026-11-15,3,,Wortschatz
 other,zeichnen,to draw,,,2026-11-23,3,,Wortschatz
@@ -808,7 +808,7 @@ other,zur Diskussion stehen,to be up for discussion / to be under debate,Der neu
 other,zur Folge haben,to result in / to have as a consequence,Die ungeplante Schwangerschaft hatte für Petra Münzberg den Abbruch der Ausbildung zur Folge.,,2026-11-22,3,"idiomatic verb phrase, from uploaded list",Redemittel
 other,zur Kenntnis nehmen,to take note of / to acknowledge,"Die Behörde nahm die Beschwerde zur Kenntnis, handelte jedoch nicht sofort.",,2026-12-04,2,"idiomatic verb phrase, from uploaded list",Redemittel
 other,zur Ruhe kommen,to find peace / to settle down / to get some rest,Toma Popescu kommt beim Angeln zur Ruhe.,,2026-11-18,2,"idiomatic verb phrase, from uploaded list",Redemittel
-other,zur Sprache bringen,to bring up / to raise (a topic),Sie brachte das heikle Thema beim Treffen geschickt zur Sprache.,,2026-11-11,2,"idiomatic verb phrase, from uploaded list",Redemittel
+other,zur Sprache bringen,to bring up / to raise (a topic),Sie brachte das heikle Thema beim Treffen geschickt zur Sprache.,,2026-12-09,3,"idiomatic verb phrase, from uploaded list",Redemittel
 other,zureden (+Dat),to encourage / to persuade,"Seine Freunde redeten ihm gut zu, die Stelle anzunehmen.",,2026-11-12,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,zusehen (bei) (+Dat),to watch / to observe,"Er sah ihr beim Kochen zu und versuchte, das Rezept zu lernen.",,2026-11-26,3,"governs case, no preposition (from uploaded list)",Verb + Kasus
 other,zustellen,to deliver,"Anscheinend wurde schon am 22.09. ein Paket für uns zugestellt, aber ich habe es noch nicht gefunden.","Apparently a package was already delivered to us on 9/22, but I haven't found it yet.",2026-12-04,3,,Wortschatz
@@ -820,7 +820,7 @@ other,ärgerlich auf (+Akk)/über (+Akk),annoyed at / about,Sie ist ärgerlich a
 other,über den Tisch ziehen,to dupe / con someone,,,2026-12-01,3,"idiom, lit. 'to pull someone over the table'",Redewendung
 other,überhaupt,at all,Ich kann überhaupt nicht arbeiten.,I can't work at all.,2026-11-12,2,,Wortschatz
 other,überholen,to pass / overtake (vehicles),Der Schnellzug hat den Bummelzug überholt.,The express train overtook the local train.,2026-11-05,2,,Wortschatz
-other,überlegen,to consider,,,2026-09-23,1,,Wortschatz
+other,überlegen,to consider,,,2026-12-09,2,,Wortschatz
 other,überlegt,considered / deliberate,,,2026-11-10,2,past participle / adjective form of überlegen,Wortschatz
 other,übernehmen,to take over / accept,,,2026-10-31,3,,Wortschatz
 other,überreichen (+Dat/+Akk),to hand over / to present,Der Bürgermeister überreichte ihr feierlich die Auszeichnung.,,2026-11-15,2,"governs case, no preposition (from uploaded list)",Verb + Kasus
