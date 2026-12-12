@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sprachgarten – Lesetext: Wenn das Vertrauen zur Verhandlungssache wird</title>
+<title>Zurück an den Tisch – Leseartikel</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#304635;
-    --head:#082310;
+    --ink:#082310;
+    --body:#304635;
     --accent:#0077c7;
     --accent-hover:#0061b0;
   }
@@ -17,105 +17,90 @@
   body{
     margin:0;
     background:#ffffff;
-    color:var(--ink);
-    font-family:'Sora', system-ui, sans-serif;
+    color:var(--body);
+    font-family:'Sora',system-ui,sans-serif;
     font-size:17px;
-    line-height:1.72;
+    line-height:1.7;
     -webkit-text-size-adjust:100%;
   }
   .wrap{
-    max-width:40rem;
+    max-width:680px;
     margin:0 auto;
-    padding:2.2rem 1.15rem 4rem;
+    padding:28px 20px 64px;
   }
   .kicker{
-    font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:0.74rem;
-    letter-spacing:0.12em;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-size:.74rem;
+    letter-spacing:.14em;
     text-transform:uppercase;
     color:var(--accent);
-    margin:0 0 0.7rem;
+    margin:0 0 10px;
   }
   h1{
-    font-family:'Libre Baskerville', Georgia, serif;
-    color:var(--head);
-    font-size:1.72rem;
-    line-height:1.3;
+    font-family:'Libre Baskerville',Georgia,serif;
+    color:var(--ink);
     font-weight:700;
-    margin:0 0 0.6rem;
+    font-size:1.75rem;
+    line-height:1.3;
+    margin:0 0 12px;
   }
   .standfirst{
-    font-family:'Libre Baskerville', Georgia, serif;
-    font-size:1.03rem;
+    font-family:'Libre Baskerville',Georgia,serif;
+    font-size:1.02rem;
     line-height:1.6;
-    color:var(--ink);
-    margin:0 0 1rem;
+    color:var(--body);
+    margin:0 0 18px;
   }
   .meta{
-    font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:0.76rem;
-    color:#5c7262;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-size:.78rem;
+    color:#5d7363;
     border-top:1px solid #dfe8e1;
     border-bottom:1px solid #dfe8e1;
-    padding:0.5rem 0;
-    margin:0 0 1.8rem;
+    padding:8px 0;
+    margin:0 0 26px;
   }
-  article p{
-    margin:0 0 1.15rem;
-  }
+  article p{margin:0 0 1.15em;}
   article p:first-of-type::first-letter{
-    font-family:'Libre Baskerville', Georgia, serif;
-    font-size:2.9rem;
-    line-height:0.9;
+    font-family:'Libre Baskerville',Georgia,serif;
+    font-size:3.1rem;
+    line-height:.9;
     float:left;
-    padding:0.12em 0.14em 0 0;
-    color:var(--head);
+    padding:4px 10px 0 0;
+    color:var(--ink);
   }
   strong{
     font-weight:600;
-    color:var(--head);
-  }
-  h2{
-    font-family:'Libre Baskerville', Georgia, serif;
-    color:var(--head);
-    font-size:1.2rem;
-    margin:2.6rem 0 0.4rem;
-  }
-  .gloss-note{
-    font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:0.76rem;
-    color:#5c7262;
-    margin:0 0 1.2rem;
-  }
-  dl{
-    margin:0;
-    border-top:1px solid #dfe8e1;
-  }
-  dt{
-    font-weight:600;
-    color:var(--head);
-    margin-top:0.85rem;
-  }
-  dd{
-    margin:0.12rem 0 0.85rem;
-    padding-bottom:0.85rem;
-    border-bottom:1px solid #eef3ef;
     color:var(--ink);
   }
-  dd span{
-    font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:0.8rem;
-    color:#5c7262;
-    display:block;
-    margin-top:0.15rem;
+  h2{
+    font-family:'Libre Baskerville',Georgia,serif;
+    color:var(--ink);
+    font-size:1.2rem;
+    margin:40px 0 14px;
+    padding-top:22px;
+    border-top:2px solid var(--ink);
   }
-  a{color:var(--accent);}
-  a:hover{color:var(--accent-hover);}
+  dl{margin:0;}
+  dt{
+    font-weight:600;
+    color:var(--ink);
+    margin-top:14px;
+  }
+  dd{
+    margin:2px 0 0;
+    padding-left:0;
+    color:var(--body);
+    font-size:.95rem;
+  }
+  dd::before{content:"→ ";color:var(--accent);}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{color:var(--accent-hover);text-decoration:underline;}
   footer{
-    margin-top:2.6rem;
-    font-family:'IBM Plex Mono', ui-monospace, monospace;
-    font-size:0.74rem;
-    color:#5c7262;
+    margin-top:40px;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-size:.74rem;
+    color:#5d7363;
   }
 </style>
 
@@ -281,88 +266,88 @@ html body p.site-page-title {
   <!-- site-header -->
 <p class="site-page-title">Lesetext</p>
 <!-- /site-header -->
-<p class="kicker">Sprachgarten · Lesetext C1 · Feuilleton</p>
-  <h1>Wenn das Vertrauen zur Verhandlungssache wird</h1>
-  <p class="standfirst">In einer mittelgroßen Stadt scheitert eine Kita-Reform. Was dort verloren geht, lässt sich in keiner Haushaltsspalte verbuchen.</p>
-  <p class="meta">336 Wörter<span class="site-date"> · 11.12.2026</span> · Niveau C1 · Lesezeit ca. 3 Minuten</p>
+<p class="kicker">Feuilleton · Gesellschaft</p>
+  <h1>Zurück an den Tisch: Vom langsamen Verschwinden des Gesprächs</h1>
+  <p class="standfirst">In mehreren deutschen Städten treffen sich Fremde zum Essen ohne Mobiltelefon. Ein Abend über Nähe, Ablenkung und die Frage, wie viel Aufmerksamkeit wir einander noch schulden.</p>
+  <p class="meta">333 Wörter<span class="site-date"> · 12.12.2026</span> · Niveau C1 · Lesezeit ca. 4 Minuten</p>
 
   <article>
-    <p>Im Foyer des Rathauses von Oberlinden hängt an diesem Donnerstagmorgen der <strong>Geruch</strong> von kaltem Kaffee. Draußen warten Eltern mit Kinderwagen, drinnen hat der Stadtrat soeben mehrheitlich <strong>gegen</strong> den Entwurf zur Reform der Kindertagesstätten <strong>gestimmt</strong>. Die Bürgermeisterin <strong>entschuldigt sich für</strong> die späte Stunde, nicht aber für das Ergebnis.</p>
+    <p>Kurz nach acht Uhr stellt die Gastgeberin eine Schale mit Walnüssen in die Mitte des Tisches und <strong>verbietet</strong> ihren Gästen jeden Blick aufs Display. Bei der <strong>Veranstaltung</strong> in einem Leipziger Hinterhof <strong>handelt es sich um</strong> ein Experiment, das inzwischen in einem Dutzend deutscher Städte Nachahmer findet: Zwanzig einander fremde Menschen essen drei Stunden lang gemeinsam, ohne Bildschirm. Wer das Aroma des <strong>sorgfältig</strong> komponierten Menüs <strong>einatmet</strong>, bevor er den ersten Gang <strong>verspeist</strong>, geht – so die Idee – auch das Gespräch langsamer an.</p>
 
-    <p>Seit Monaten <strong>üben</strong> Elterninitiativen <strong>Kritik an</strong> den Öffnungszeiten der städtischen Einrichtungen, die eine Berufstätigkeit beider Eltern faktisch unmöglich machen. Die <strong>Unzufriedenheit mit</strong> der kommunalen Betreuungspolitik hat eine Schärfe erreicht, die selbst erfahrene Kommunalpolitiker überrascht. „Das <strong>Erstaunen über</strong> unsere Hartnäckigkeit sagt mehr über das Rathaus aus als über uns“, sagt Marlen Vogt, Sprecherin der Initiative. Sie und ihre Mitstreiterinnen haben gelernt, <strong>Einfluss auf</strong> politische Entscheidungen zu <strong>nehmen</strong>: durch Anhörungen, Petitionen, geduldige Hintergrundgespräche.</p>
+    <p>Zunächst <strong>sprechen</strong> die Gäste <strong>über</strong> das Wetter und die Parkplatznot. Nach dem zweiten Gang jedoch <strong>unterhalten</strong> sie sich <strong>über</strong> Dinge, die sonst ungesagt bleiben: über Trennungen, über Schulden, über die Angst vor dem Älterwerden. Ein Mann Anfang vierzig berichtet, er sei jahrelang <strong>eifersüchtig auf</strong> die Kollegen seiner Frau gewesen – bis ein einziges langes Gespräch genügte, um das <strong>Missverständnis</strong> zu <strong>klären</strong>. Die Gastgeberin, eine frühere Restaurantleiterin, kennt diesen Effekt: Nichts öffne Menschen so zuverlässig wie ein Teller zwischen ihnen.</p>
 
-    <p>Die Verwaltung verweist auf die Finanzen. Wer die <strong>Kosten</strong> für zusätzliches Personal <strong>tragen</strong> solle, sei ungeklärt; das Land halte sich zurück. Zwölf Jahre lang habe man das Thema vertagt, heißt es in einer Stellungnahme, die mehr Verwaltungsdeutsch als Haltung enthält. <strong>Vernünftig</strong> klingt das – und verschweigt doch, dass die Kommune andere Projekte sehr wohl in <strong>Betracht gezogen</strong> hat, ein Parkhaus etwa, dessen Finanzierung binnen weniger Wochen <strong>erledigt</strong> war.</p>
+    <p>Die Soziologin Marthe Renken, die das Format wissenschaftlich begleitet, <strong>bezieht sich auf</strong> Langzeitstudien, wenn sie von der <strong>Wirkung</strong> digitaler Kommunikation <strong>auf</strong> die Qualität unserer <strong>Beziehungen</strong> spricht. Ihr Befund ist unbequem: Die Häufigkeit eines Kontakts <strong>entspricht</strong> keineswegs seiner Tiefe. Man <strong>schreibt</strong> einander täglich Nachrichten und <strong>erkennt</strong> doch nicht, dass das Gegenüber seit Wochen schlecht schläft. In diesem <strong>Zusammenhang</strong> verweist Renken auf die wachsende <strong>Unfreundlichkeit</strong> vieler Kunden <strong>zum</strong> Personal in Cafés und Geschäften: Wer nur halb anwesend ist, nimmt sein Gegenüber kaum noch als Person wahr.</p>
 
-    <p>Es geht um mehr als um Stunden auf dem Papier. Eine Gesellschaft, die hohe <strong>Ansprüche stellt</strong> – an Produktivität, an Flexibilität, an das Gelingen von Elternschaft –, muss aushalten, dass diese Ansprüche zurückkommen. Wer morgens Kinder bringt, tagsüber arbeitet und abends noch Behördengänge erledigt, <strong>verabscheut</strong> nichts so sehr wie Öffnungszeiten, die mit der Lebenswirklichkeit nichts zu tun haben. Und wer den Eindruck gewinnt, die Politik habe sein <strong>Vertrauen missbraucht</strong>, <strong>verliert</strong> irgendwann die Lust an jeder Form von Beteiligung. Der Preis dieser Entfremdung ist hoch: Wer einmal abgewandert ist, kehrt selten zurück.</p>
-
-    <p>Denn das <strong>Vertrauen auf</strong> eine verlässliche Infrastruktur <strong>prägt</strong> die Entscheidung junger Familien, in einer Stadt zu bleiben oder sie zu verlassen – stärker als jede Imagekampagne. Man <strong>wünscht</strong> den Verantwortlichen deshalb einen gewöhnlichen Nachmittag in einer Gruppe mit vierundzwanzig Kindern: <strong>kein Druck</strong>, nur Anschauung. Die Initiative jedenfalls <strong>freut sich darauf, dass</strong> im Herbst erneut abgestimmt wird – und sie wird wieder im Foyer stehen.</p>
+    <p>Man mag das für Kulturpessimismus halten, und tatsächlich ist die Klage über den Verfall der Tischkultur so alt wie der Tisch selbst. Wer einem Menschen gegenübersitzt, liest Zögern, Ironie und Verletzlichkeit; eine Textnachricht liefert davon nichts. Doch das <strong>Geheimnis</strong> dieses Abends liegt nicht im Essen, sondern in der schlichten Verpflichtung, für einige Stunden unerreichbar zu sein. Es ist ein kleines <strong>Opfer</strong> – und offenbar eines, das sich lohnt. Als gegen Mitternacht die Displays wieder aufleuchten, bleibt bei vielen der Eindruck, ein kleines <strong>Ereignis</strong> erlebt zu haben, von dem sie morgen erzählen werden.</p>
   </article>
 
   <h2>English gloss</h2>
-  <p class="gloss-note">in order of first appearance in the text</p>
   <dl>
-    <dt>der Geruch</dt>
-    <dd>the smell</dd>
+    <dt>verbieten (+Dat/+Akk)</dt>
+    <dd>to forbid / to prohibit</dd>
 
-    <dt>stimmen gegen (+Akk)</dt>
-    <dd>to vote against; to oppose</dd>
+    <dt>die Veranstaltung</dt>
+    <dd>the event (organised occasion)</dd>
 
-    <dt>sich entschuldigen für (+Akk)</dt>
-    <dd>to apologise for</dd>
+    <dt>sich handeln um (+Akk)</dt>
+    <dd>to be about / to concern / to be a matter of</dd>
 
-    <dt>Kritik üben an (+Dat)</dt>
-    <dd>to criticise; to level criticism at</dd>
+    <dt>sorgfältig</dt>
+    <dd>carefully, meticulously</dd>
 
-    <dt>die Unzufriedenheit mit (+Dat)</dt>
-    <dd>dissatisfaction with</dd>
+    <dt>einatmen</dt>
+    <dd>to inhale, to breathe in</dd>
 
-    <dt>das Erstaunen über (+Akk)</dt>
-    <dd>the astonishment / amazement at</dd>
+    <dt>verspeisen</dt>
+    <dd>to devour / to eat up</dd>
 
-    <dt>Einfluss nehmen auf (+Akk)</dt>
-    <dd>to exert influence on; to have an impact on</dd>
+    <dt>sprechen über (+Akk)</dt>
+    <dd>to talk about / to speak about</dd>
 
-    <dt>Kosten tragen</dt>
-    <dd>to bear / cover the costs</dd>
+    <dt>sich unterhalten über (+Akk)</dt>
+    <dd>to talk about / to have a conversation about</dd>
 
-    <dt>vernünftig</dt>
-    <dd>reasonable, sensible</dd>
+    <dt>eifersüchtig auf (+Akk)</dt>
+    <dd>jealous of</dd>
 
-    <dt>in Betracht ziehen</dt>
-    <dd>to take into consideration; to consider</dd>
+    <dt>ein Missverständnis klären</dt>
+    <dd>to clear up a misunderstanding</dd>
 
-    <dt>erledigen</dt>
-    <dd>to take care of; to get done, settle</dd>
+    <dt>sich beziehen auf (+Akk)</dt>
+    <dd>to refer to / to relate to</dd>
 
-    <dt>Ansprüche stellen (an +Akk)</dt>
-    <dd>to make demands; to have expectations (of)</dd>
+    <dt>die Wirkung auf (+Akk)</dt>
+    <dd>the effect on</dd>
 
-    <dt>verabscheuen</dt>
-    <dd>to detest, loathe</dd>
+    <dt>die Beziehung(en)</dt>
+    <dd>the relationship(s)</dd>
 
-    <dt>Vertrauen missbrauchen</dt>
-    <dd>to abuse / betray trust</dd>
+    <dt>entsprechen (+Dat)</dt>
+    <dd>to correspond to</dd>
 
-    <dt>verlieren</dt>
-    <dd>to lose</dd>
+    <dt>schreiben (+Dat/+Akk)</dt>
+    <dd>to write (something to someone)</dd>
 
-    <dt>das Vertrauen auf (+Akk) / in (+Akk)</dt>
-    <dd>the trust / confidence in</dd>
+    <dt>erkennen</dt>
+    <dd>to recognize, to realise</dd>
 
-    <dt>prägen</dt>
-    <dd>to shape, to mould (a character, an era, a decision)</dd>
+    <dt>der Zusammenhang</dt>
+    <dd>the context / the connection</dd>
 
-    <dt>wünschen (+Dat/+Akk)</dt>
-    <dd>to wish (someone something)</dd>
+    <dt>die Unfreundlichkeit zu (+Dat)</dt>
+    <dd>the unfriendliness towards</dd>
 
-    <dt>kein Druck / keinen Druck</dt>
-    <dd>no pressure</dd>
+    <dt>das Geheimnis</dt>
+    <dd>the secret</dd>
 
-    <dt>sich freuen darauf, dass …</dt>
-    <dd>to look forward to (the fact that) …</dd>
+    <dt>das Opfer</dt>
+    <dd>the sacrifice / the victim</dd>
+
+    <dt>das Ereignis</dt>
+    <dd>the event (something that happens, an occurrence)</dd>
   </dl>
 
-  <footer>Sprachgarten · Lesetraining C1 · Alle Personen und Orte in diesem Text sind erfunden.</footer>
+  <footer>Sprachgarten · Lesetraining C1 · Zieltexte 300–400 Wörter</footer>
 
 </div>
 
